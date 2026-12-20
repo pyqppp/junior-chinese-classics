@@ -1,0 +1,2703 @@
+{
+  "volume": "七年级上册",
+  "volume_code": "七上",
+  "unit_count": 6,
+  "lessons": [
+    {
+      "id": "7A-04",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第一单元",
+      "lesson_no": 4,
+      "lesson_title": "古代诗歌四首",
+      "lesson": "4 古代诗歌四首",
+      "section": "课内古诗文",
+      "pdf_pages": [
+        22,
+        23,
+        24
+      ],
+      "textbook_pages": [
+        15,
+        16,
+        17
+      ],
+      "shared_notes": [],
+      "work_ids": [
+        "7A-04-01",
+        "7A-04-02",
+        "7A-04-03",
+        "7A-04-04"
+      ],
+      "works": [
+        {
+          "id": "7A-04-01",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第一单元",
+          "section": "课内古诗文",
+          "lesson_id": "7A-04",
+          "lesson_no": 4,
+          "lesson_title": "古代诗歌四首",
+          "lesson": "4 古代诗歌四首",
+          "title": "观沧海",
+          "author": "曹操",
+          "dynasty": "东汉末",
+          "byline": "曹操",
+          "genre": "诗",
+          "text": "东临碣石，以观沧海。\n水何澹澹，山岛竦峙。\n树木丛生，百草丰茂。\n秋风萧瑟，洪波涌起。\n日月之行，若出其中；\n星汉灿烂，若出其里。\n幸甚至哉，歌以咏志。",
+          "text_lines": [
+            "东临碣石，以观沧海。",
+            "水何澹澹，山岛竦峙。",
+            "树木丛生，百草丰茂。",
+            "秋风萧瑟，洪波涌起。",
+            "日月之行，若出其中；",
+            "星汉灿烂，若出其里。",
+            "幸甚至哉，歌以咏志。"
+          ],
+          "text_compact": "东临碣石，以观沧海。水何澹澹，山岛竦峙。树木丛生，百草丰茂。秋风萧瑟，洪波涌起。日月之行，若出其中；星汉灿烂，若出其里。幸甚至哉，歌以咏志。",
+          "appreciation": null,
+          "appreciation_lines": [],
+          "appreciation_compact": null,
+          "notes": [
+            {
+              "text": "选自《曹操集·诗集》（中华书局2018年版）。这是曹操诗《步出夏门行》的第一章。曹操（155—220），字孟德，沛国谯（qiáo）县（今安徽亳州）人，东汉末政治家、军事家、文学家。",
+              "pdf_page": 22,
+              "textbook_page": 15,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔临〕到达，登上。",
+              "pdf_page": 22,
+              "textbook_page": 15,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔碣（jié）石〕山名，在今河北昌黎西北。东汉建安十二年（207）秋天，曹操征乌桓时曾路经这里。",
+              "pdf_page": 22,
+              "textbook_page": 15,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔澹（dàn）澹〕水波荡漾的样子。",
+              "pdf_page": 22,
+              "textbook_page": 15,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔竦峙（sǒngzhì）〕耸立。竦、峙，都是耸立的意思。",
+              "pdf_page": 22,
+              "textbook_page": 15,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 5
+            },
+            {
+              "text": "〔星汉〕银河。",
+              "pdf_page": 22,
+              "textbook_page": 15,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 6
+            },
+            {
+              "text": "〔幸甚至哉〕幸运得很，好极了。幸，幸运。至，达到极点。最后两句诗在《步出夏门行》各章末尾都有，是诗歌合乐时所加的套语，与正文内容没有直接关系。",
+              "pdf_page": 22,
+              "textbook_page": 15,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 7
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            22
+          ],
+          "textbook_pages": [
+            15
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        },
+        {
+          "id": "7A-04-02",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第一单元",
+          "section": "课内古诗文",
+          "lesson_id": "7A-04",
+          "lesson_no": 4,
+          "lesson_title": "古代诗歌四首",
+          "lesson": "4 古代诗歌四首",
+          "title": "次北固山下",
+          "author": "王湾",
+          "dynasty": "唐",
+          "byline": "王湾",
+          "genre": "诗",
+          "text": "客路青山外，行舟绿水前。\n潮平两岸阔，风正一帆悬。\n海日生残夜，江春入旧年。\n乡书何处达，归雁洛阳边。",
+          "text_lines": [
+            "客路青山外，行舟绿水前。",
+            "潮平两岸阔，风正一帆悬。",
+            "海日生残夜，江春入旧年。",
+            "乡书何处达，归雁洛阳边。"
+          ],
+          "text_compact": "客路青山外，行舟绿水前。潮平两岸阔，风正一帆悬。海日生残夜，江春入旧年。乡书何处达，归雁洛阳边。",
+          "appreciation": null,
+          "appreciation_lines": [],
+          "appreciation_compact": null,
+          "notes": [
+            {
+              "text": "选自《全唐诗》卷一百一十五（中华书局1960年版）。次，停宿。北固山，在今江苏镇江北。王湾，生卒年不详，洛阳（今属河南）人，唐代诗人。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔客路〕旅人前行的路。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔潮平两岸阔〕潮水涨满，与两岸齐平，整个江面十分开阔。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔海日生残夜〕夜还未消尽，红日已从海上升起。残夜，指夜将尽未尽之时。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔江春入旧年〕旧年未过，江上新春已来。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 5
+            },
+            {
+              "text": "〔归雁洛阳边〕希望北归的大雁捎一封家书到洛阳。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 6
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            23
+          ],
+          "textbook_pages": [
+            16
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        },
+        {
+          "id": "7A-04-03",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第一单元",
+          "section": "课内古诗文",
+          "lesson_id": "7A-04",
+          "lesson_no": 4,
+          "lesson_title": "古代诗歌四首",
+          "lesson": "4 古代诗歌四首",
+          "title": "闻王昌龄左迁龙标遥有此寄",
+          "author": "李白",
+          "dynasty": "唐",
+          "byline": "李白",
+          "genre": "诗",
+          "text": "杨花落尽子规啼，闻道龙标过五溪。\n我寄愁心与明月，随君直到夜郎西。",
+          "text_lines": [
+            "杨花落尽子规啼，闻道龙标过五溪。",
+            "我寄愁心与明月，随君直到夜郎西。"
+          ],
+          "text_compact": "杨花落尽子规啼，闻道龙标过五溪。我寄愁心与明月，随君直到夜郎西。",
+          "appreciation": null,
+          "appreciation_lines": [],
+          "appreciation_compact": null,
+          "notes": [
+            {
+              "text": "选自《李白集校注》卷十三（上海古籍出版社1980年版）。王昌龄（？—约756），字少伯，京兆长安（今陕西西安）人，唐代诗人。天宝年间被贬为龙标尉。左迁，指降职。古代以右为尊，左为卑。龙标，唐代县名，在今湖南洪江西。李白（701—762），字太白，号青莲居士，唐代诗人，出生于西域，幼时随父迁居绵州昌隆（今四川江油）。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "g",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔杨花〕柳絮。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔子规〕即杜鹃，又称“布谷鸟”。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔龙标〕指王昌龄。古代常用官职或任官之地的州县名来称呼一个人。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "j",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔五溪〕今湖南西部、贵州东部五条溪流的合称。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "k",
+              "is_source_note": false,
+              "order": 5
+            },
+            {
+              "text": "〔夜郎〕唐代夜郎有三处，两个在今贵州桐梓，本诗所说的“夜郎”在今湖南怀化境内。",
+              "pdf_page": 23,
+              "textbook_page": 16,
+              "marker": "l",
+              "is_source_note": false,
+              "order": 6
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            23
+          ],
+          "textbook_pages": [
+            16
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        },
+        {
+          "id": "7A-04-04",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第一单元",
+          "section": "课内古诗文",
+          "lesson_id": "7A-04",
+          "lesson_no": 4,
+          "lesson_title": "古代诗歌四首",
+          "lesson": "4 古代诗歌四首",
+          "title": "天净沙·秋思",
+          "author": "马致远",
+          "dynasty": "元",
+          "byline": "马致远",
+          "genre": "曲",
+          "text": "枯藤老树昏鸦，小桥流水人家，古道\n西风瘦马。夕阳西下，断肠人在天涯。",
+          "text_lines": [
+            "枯藤老树昏鸦，小桥流水人家，古道",
+            "西风瘦马。夕阳西下，断肠人在天涯。"
+          ],
+          "text_compact": "枯藤老树昏鸦，小桥流水人家，古道西风瘦马。夕阳西下，断肠人在天涯。",
+          "appreciation": null,
+          "appreciation_lines": [],
+          "appreciation_compact": null,
+          "notes": [
+            {
+              "text": "选自《全元散曲》（中华书局2018年版）。天净沙，曲牌名。思，思绪。马致远（约1251—1321以后），号东篱，一说字千里，大都（今北京）人，元代戏曲作家、散曲家。",
+              "pdf_page": 24,
+              "textbook_page": 17,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔昏鸦〕黄昏时将要回巢的乌鸦。",
+              "pdf_page": 24,
+              "textbook_page": 17,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔断肠〕形容悲伤到极点。",
+              "pdf_page": 24,
+              "textbook_page": 17,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔天涯〕天边，指远离家乡的地方。",
+              "pdf_page": 24,
+              "textbook_page": 17,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            24
+          ],
+          "textbook_pages": [
+            17
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        }
+      ]
+    },
+    {
+      "id": "7A-08",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第二单元",
+      "lesson_no": 8,
+      "lesson_title": "《世说新语》二则",
+      "lesson": "8 《世说新语》二则",
+      "section": "课内古诗文",
+      "pdf_pages": [
+        41,
+        42
+      ],
+      "textbook_pages": [
+        34,
+        35
+      ],
+      "shared_notes": [
+        {
+          "text": "选自《世说新语笺疏》（中华书局1983年版）。《世说新语》，南朝宋临川王刘义庆（403—444）组织编写的一部志人小说集，主要记载汉末至东晋士大夫的言谈、逸事。课文所选两则分别出自《言语》篇和《方正》篇，题目为编者所加。",
+          "pdf_page": 41,
+          "textbook_page": 34,
+          "marker": "a",
+          "is_source_note": true,
+          "order": 1
+        }
+      ],
+      "work_ids": [
+        "7A-08-01",
+        "7A-08-02"
+      ],
+      "works": [
+        {
+          "id": "7A-08-01",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第二单元",
+          "section": "课内古诗文",
+          "lesson_id": "7A-08",
+          "lesson_no": 8,
+          "lesson_title": "《世说新语》二则",
+          "lesson": "8 《世说新语》二则",
+          "title": "咏雪",
+          "author": "刘义庆（组织编写）",
+          "dynasty": "南朝宋",
+          "byline": null,
+          "genre": "文言文",
+          "text": "谢太傅寒雪日内集，与儿女讲论文义。俄而雪骤，公欣然曰：\n“白雪纷纷何所似？”兄子胡儿曰：“撒盐空中差可拟。”兄女曰：“未若\n柳絮因风起。”公大笑乐。即公大兄无奕女，左将军王凝之妻也。",
+          "text_lines": [
+            "谢太傅寒雪日内集，与儿女讲论文义。俄而雪骤，公欣然曰：",
+            "“白雪纷纷何所似？”兄子胡儿曰：“撒盐空中差可拟。”兄女曰：“未若",
+            "柳絮因风起。”公大笑乐。即公大兄无奕女，左将军王凝之妻也。"
+          ],
+          "text_compact": "谢太傅寒雪日内集，与儿女讲论文义。俄而雪骤，公欣然曰：“白雪纷纷何所似？”兄子胡儿曰：“撒盐空中差可拟。”兄女曰：“未若柳絮因风起。”公大笑乐。即公大兄无奕女，左将军王凝之妻也。",
+          "appreciation": null,
+          "appreciation_lines": [],
+          "appreciation_compact": null,
+          "notes": [
+            {
+              "text": "〔谢太傅〕即谢安（320—385），字安石，陈郡阳夏（jiǎ）（今河南太康）人，东晋政治家。死后追赠为太傅。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 1
+            },
+            {
+              "text": "〔内集〕把家里人聚集在一起。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔儿女〕子女，这里泛指家里的小辈，包括侄儿侄女。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔文义〕文章的义理。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔俄而〕不久，一会儿。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 5
+            },
+            {
+              "text": "〔骤〕急。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 6
+            },
+            {
+              "text": "〔何所似〕像什么。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 7
+            },
+            {
+              "text": "〔胡儿〕即谢朗，字长度，小名胡儿，谢安次兄谢据的长子。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 8
+            },
+            {
+              "text": "〔差（chā）可拟〕大体可以相比。差，大体。拟，相比。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "j",
+              "is_source_note": false,
+              "order": 9
+            },
+            {
+              "text": "〔未若〕不如，不及。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "k",
+              "is_source_note": false,
+              "order": 10
+            },
+            {
+              "text": "〔因风〕乘风。因，趁、乘。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "l",
+              "is_source_note": false,
+              "order": 11
+            },
+            {
+              "text": "〔公大兄无奕女〕指东晋诗人谢道韫（yùn），谢无奕之女，聪慧有才辩。无奕，谢安长兄谢奕，字无奕。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "m",
+              "is_source_note": false,
+              "order": 12
+            },
+            {
+              "text": "〔王凝之〕字叔平，书法家王羲之的次子，曾任左将军。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "n",
+              "is_source_note": false,
+              "order": 13
+            }
+          ],
+          "lesson_shared_notes": [
+            {
+              "text": "选自《世说新语笺疏》（中华书局1983年版）。《世说新语》，南朝宋临川王刘义庆（403—444）组织编写的一部志人小说集，主要记载汉末至东晋士大夫的言谈、逸事。课文所选两则分别出自《言语》篇和《方正》篇，题目为编者所加。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            }
+          ],
+          "pdf_pages": [
+            41
+          ],
+          "textbook_pages": [
+            34
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        },
+        {
+          "id": "7A-08-02",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第二单元",
+          "section": "课内古诗文",
+          "lesson_id": "7A-08",
+          "lesson_no": 8,
+          "lesson_title": "《世说新语》二则",
+          "lesson": "8 《世说新语》二则",
+          "title": "陈太丘与友期行",
+          "author": "刘义庆（组织编写）",
+          "dynasty": "南朝宋",
+          "byline": null,
+          "genre": "文言文",
+          "text": "陈太丘与友期行，期日中。过中不至，太丘舍去，去后乃至。元方\n时年七岁，门外戏。客问元方：“尊君在不？”答曰：“待君久不至，已去。”\n友人便怒曰：“非人哉！与人期行，相委而去。”元方曰：“君与家君期日\n中。日中不至，则是无信；对子骂父，则是无礼。”友人惭，下车引之。元方\n入门不顾。",
+          "text_lines": [
+            "陈太丘与友期行，期日中。过中不至，太丘舍去，去后乃至。元方",
+            "时年七岁，门外戏。客问元方：“尊君在不？”答曰：“待君久不至，已去。”",
+            "友人便怒曰：“非人哉！与人期行，相委而去。”元方曰：“君与家君期日",
+            "中。日中不至，则是无信；对子骂父，则是无礼。”友人惭，下车引之。元方",
+            "入门不顾。"
+          ],
+          "text_compact": "陈太丘与友期行，期日中。过中不至，太丘舍去，去后乃至。元方时年七岁，门外戏。客问元方：“尊君在不？”答曰：“待君久不至，已去。”友人便怒曰：“非人哉！与人期行，相委而去。”元方曰：“君与家君期日中。日中不至，则是无信；对子骂父，则是无礼。”友人惭，下车引之。元方入门不顾。",
+          "appreciation": null,
+          "appreciation_lines": [],
+          "appreciation_compact": null,
+          "notes": [
+            {
+              "text": "〔陈太丘〕即陈寔（shí）（104—186或187），字仲弓，东汉颍（yǐng）川许县（今河南许昌东）人。曾任太丘长。太丘，县名，治所在今河南永城西北。",
+              "pdf_page": 42,
+              "textbook_page": 35,
+              "marker": "a",
+              "is_source_note": false,
+              "order": 1
+            },
+            {
+              "text": "〔期行〕相约同行。期，约定。",
+              "pdf_page": 42,
+              "textbook_page": 35,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔日中〕正午时分。",
+              "pdf_page": 42,
+              "textbook_page": 35,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔舍去〕丢下（他）而离开。舍，丢下。去，离开。",
+              "pdf_page": 42,
+              "textbook_page": 35,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔乃〕才。",
+              "pdf_page": 42,
+              "textbook_page": 35,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 5
+            },
+            {
+              "text": "〔元方〕即陈纪（129—199），字元方，陈寔的长子。",
+              "pdf_page": 42,
+              "textbook_page": 35,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 6
+            },
+            {
+              "text": "〔尊君在不（fǒu）〕令尊在不在？尊君，对别人父亲的尊称。不，同“否”。",
+              "pdf_page": 42,
+              "textbook_page": 35,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 7
+            },
+            {
+              "text": "〔相委而去〕丢下我走了。相，表示动作偏指一方。委，丢下。",
+              "pdf_page": 42,
+              "textbook_page": 35,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 8
+            },
+            {
+              "text": "〔家君〕对人谦称自己的父亲。",
+              "pdf_page": 42,
+              "textbook_page": 35,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 9
+            },
+            {
+              "text": "〔引〕拉。",
+              "pdf_page": 42,
+              "textbook_page": 35,
+              "marker": "j",
+              "is_source_note": false,
+              "order": 10
+            },
+            {
+              "text": "〔顾〕回头看。",
+              "pdf_page": 42,
+              "textbook_page": 35,
+              "marker": "k",
+              "is_source_note": false,
+              "order": 11
+            }
+          ],
+          "lesson_shared_notes": [
+            {
+              "text": "选自《世说新语笺疏》（中华书局1983年版）。《世说新语》，南朝宋临川王刘义庆（403—444）组织编写的一部志人小说集，主要记载汉末至东晋士大夫的言谈、逸事。课文所选两则分别出自《言语》篇和《方正》篇，题目为编者所加。",
+              "pdf_page": 41,
+              "textbook_page": 34,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            }
+          ],
+          "pdf_pages": [
+            42
+          ],
+          "textbook_pages": [
+            35
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        }
+      ]
+    },
+    {
+      "id": "7A-12",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第三单元",
+      "lesson_no": 12,
+      "lesson_title": "《论语》十二章",
+      "lesson": "12 《论语》十二章",
+      "section": "课内古诗文",
+      "pdf_pages": [
+        69,
+        70,
+        71
+      ],
+      "textbook_pages": [
+        62,
+        63,
+        64
+      ],
+      "shared_notes": [],
+      "work_ids": [
+        "7A-12-01"
+      ],
+      "works": [
+        {
+          "id": "7A-12-01",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第三单元",
+          "section": "课内古诗文",
+          "lesson_id": "7A-12",
+          "lesson_no": 12,
+          "lesson_title": "《论语》十二章",
+          "lesson": "12 《论语》十二章",
+          "title": "《论语》十二章",
+          "author": "孔子弟子及再传弟子",
+          "dynasty": "春秋战国",
+          "byline": null,
+          "genre": "文言文",
+          "text": "子曰：“学而时习之，不亦说乎？有朋自远方来，不亦乐乎？人不知\n而不愠，不亦君子乎？”（《学而》）\n曾子曰：“吾日三省吾身：为人谋而不忠乎？与朋友交而不\n信乎？传不习乎？”\n（《学而》）\n子曰：“吾十有五而志\n于学，三十而立，四十\n而不惑，五十而知天\n命，六十而耳顺，七十\n而从心所欲，不逾矩。”\n（《为政》）\n子曰：“温故而知新，可以为师矣。”（《为政》）\n子曰：“学而不思则罔，思而不学则殆。”（《为政》）\n子曰：“贤哉，回也！一箪食，一瓢饮，在陋巷，人不堪其忧，回\n也不改其乐。贤哉，回也！”（《雍也》）\n子曰：“知之者不如好之者，好之者不如乐之者。”（《雍也》）\n子曰：“饭疏食，饮水，曲肱而枕之，乐亦在其中矣。不义而富且贵，\n于我如浮云。”（《述而》）\n子曰：“三人行，必有我师焉。择其善者而从之，其不善者而改之。”\n（《述而》）\n子在川上曰：“逝者如斯夫，不舍昼夜。”（《子罕》）\n子曰：“三军可夺帅也，匹夫不可夺志也。”（《子罕》）\n子夏曰：“博学而笃志，切问而近思，仁在其中矣。”（《子张》）",
+          "text_lines": [
+            "子曰：“学而时习之，不亦说乎？有朋自远方来，不亦乐乎？人不知",
+            "而不愠，不亦君子乎？”（《学而》）",
+            "曾子曰：“吾日三省吾身：为人谋而不忠乎？与朋友交而不",
+            "信乎？传不习乎？”",
+            "（《学而》）",
+            "子曰：“吾十有五而志",
+            "于学，三十而立，四十",
+            "而不惑，五十而知天",
+            "命，六十而耳顺，七十",
+            "而从心所欲，不逾矩。”",
+            "（《为政》）",
+            "子曰：“温故而知新，可以为师矣。”（《为政》）",
+            "子曰：“学而不思则罔，思而不学则殆。”（《为政》）",
+            "子曰：“贤哉，回也！一箪食，一瓢饮，在陋巷，人不堪其忧，回",
+            "也不改其乐。贤哉，回也！”（《雍也》）",
+            "子曰：“知之者不如好之者，好之者不如乐之者。”（《雍也》）",
+            "子曰：“饭疏食，饮水，曲肱而枕之，乐亦在其中矣。不义而富且贵，",
+            "于我如浮云。”（《述而》）",
+            "子曰：“三人行，必有我师焉。择其善者而从之，其不善者而改之。”",
+            "（《述而》）",
+            "子在川上曰：“逝者如斯夫，不舍昼夜。”（《子罕》）",
+            "子曰：“三军可夺帅也，匹夫不可夺志也。”（《子罕》）",
+            "子夏曰：“博学而笃志，切问而近思，仁在其中矣。”（《子张》）"
+          ],
+          "text_compact": "子曰：“学而时习之，不亦说乎？有朋自远方来，不亦乐乎？人不知而不愠，不亦君子乎？”（《学而》）曾子曰：“吾日三省吾身：为人谋而不忠乎？与朋友交而不信乎？传不习乎？”（《学而》）子曰：“吾十有五而志于学，三十而立，四十而不惑，五十而知天命，六十而耳顺，七十而从心所欲，不逾矩。”（《为政》）子曰：“温故而知新，可以为师矣。”（《为政》）子曰：“学而不思则罔，思而不学则殆。”（《为政》）子曰：“贤哉，回也！一箪食，一瓢饮，在陋巷，人不堪其忧，回也不改其乐。贤哉，回也！”（《雍也》）子曰：“知之者不如好之者，好之者不如乐之者。”（《雍也》）子曰：“饭疏食，饮水，曲肱而枕之，乐亦在其中矣。不义而富且贵，于我如浮云。”（《述而》）子曰：“三人行，必有我师焉。择其善者而从之，其不善者而改之。”（《述而》）子在川上曰：“逝者如斯夫，不舍昼夜。”（《子罕》）子曰：“三军可夺帅也，匹夫不可夺志也。”（《子罕》）子夏曰：“博学而笃志，切问而近思，仁在其中矣。”（《子张》）",
+          "appreciation": null,
+          "appreciation_lines": [],
+          "appreciation_compact": null,
+          "notes": [
+            {
+              "text": "选自《论（lún）语译注》（中华书局1980年版）。《论语》，儒家经典著作，是记录孔子及其弟子言行的一部书。共二十篇。东汉列为“七经”之一，宋代把它与《大学》《中庸》《孟子》合称为“四书”。孔子（前551—前479），名丘，字仲尼，鲁国陬（zōu）邑（今山东曲阜东南）人，春秋末期思想家、政治家、教育家。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔子〕古代对男子的尊称，这里指孔子。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔时习〕按时温习。时，按时。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔不亦说乎〕不是很愉快吗？不亦……乎，常用于表示委婉的反问。说，同“悦”，愉快。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔愠（yùn）〕生气，恼怒。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 5
+            },
+            {
+              "text": "〔君子〕指有才德的人。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 6
+            },
+            {
+              "text": "〔学而〕和下文的“为政”“雍也”“述而”等一样，都是《论语》的篇名，是从各篇第一章第一句中摘取出来的，并没有特别的意义。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 7
+            },
+            {
+              "text": "〔曾子（前505—前436）〕姓曾，名参（shēn），字子舆，春秋末期鲁国人，孔子的弟子。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 8
+            },
+            {
+              "text": "〔吾（wú）〕人称代词，我。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 9
+            },
+            {
+              "text": "〔日〕每天。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "j",
+              "is_source_note": false,
+              "order": 10
+            },
+            {
+              "text": "〔三省（xǐng）〕多次进行自我检查。三，泛指多次。一说，实指，即下文所说的三个方面。省，自我检查、反省。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "k",
+              "is_source_note": false,
+              "order": 11
+            },
+            {
+              "text": "〔为人谋〕替人谋划事情。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "l",
+              "is_source_note": false,
+              "order": 12
+            },
+            {
+              "text": "〔忠〕竭尽自己的心力。",
+              "pdf_page": 69,
+              "textbook_page": 62,
+              "marker": "m",
+              "is_source_note": false,
+              "order": 13
+            },
+            {
+              "text": "〔信〕诚信。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "a",
+              "is_source_note": false,
+              "order": 14
+            },
+            {
+              "text": "〔传（chuán）〕传授，这里指老师传授的知识。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 15
+            },
+            {
+              "text": "〔十有五〕十五岁。有，同“又”，用于整数和零数之间。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 16
+            },
+            {
+              "text": "〔立〕立身，指能有所成就。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 17
+            },
+            {
+              "text": "〔惑〕疑惑。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 18
+            },
+            {
+              "text": "〔天命〕上天的意旨。古人认为天是世间万物的主宰。命，命令。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 19
+            },
+            {
+              "text": "〔耳顺〕对此有多种解释，通常认为是指能听得进不同的意见。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 20
+            },
+            {
+              "text": "〔从心所欲〕顺从意愿。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 21
+            },
+            {
+              "text": "〔逾矩〕越过法度。逾，越过。矩，法度。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 22
+            },
+            {
+              "text": "〔温故而知新〕温习学过的知识，可以得到新的理解和体会。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "j",
+              "is_source_note": false,
+              "order": 23
+            },
+            {
+              "text": "〔罔（wǎng）〕迷惑，意思是感到迷茫而无所适从。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "k",
+              "is_source_note": false,
+              "order": 24
+            },
+            {
+              "text": "〔殆（dài）〕疑惑。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "l",
+              "is_source_note": false,
+              "order": 25
+            },
+            {
+              "text": "〔回〕即颜回（前521—前490），字子渊，春秋末期鲁国人，孔子的弟子。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "m",
+              "is_source_note": false,
+              "order": 26
+            },
+            {
+              "text": "〔箪（dān）〕古代盛饭用的圆形竹器，也有用芦苇等制成的。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "n",
+              "is_source_note": false,
+              "order": 27
+            },
+            {
+              "text": "〔堪〕能忍受。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "o",
+              "is_source_note": false,
+              "order": 28
+            },
+            {
+              "text": "〔之〕代词，它，指学问和事业。一说，指仁德。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "p",
+              "is_source_note": false,
+              "order": 29
+            },
+            {
+              "text": "〔者〕代词，……的人。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "q",
+              "is_source_note": false,
+              "order": 30
+            },
+            {
+              "text": "〔好（hào）〕喜爱，爱好。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "r",
+              "is_source_note": false,
+              "order": 31
+            },
+            {
+              "text": "〔乐〕以……为快乐。",
+              "pdf_page": 70,
+              "textbook_page": 63,
+              "marker": "!9",
+              "is_source_note": false,
+              "order": 32
+            },
+            {
+              "text": "〔饭疏食，饮水〕吃粗粮，喝冷水。饭，吃。疏食，粗粮。水，文言文中称冷水为“水”，热水为“汤”。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "a",
+              "is_source_note": false,
+              "order": 33
+            },
+            {
+              "text": "〔肱（gōng）〕胳膊上从肩到肘的部分，这里指胳膊。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 34
+            },
+            {
+              "text": "〔于〕介词，对，对于。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 35
+            },
+            {
+              "text": "〔如浮云〕像浮云一样。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 36
+            },
+            {
+              "text": "〔焉〕于此，意思是在其中。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 37
+            },
+            {
+              "text": "〔善者〕好的方面，优点。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 38
+            },
+            {
+              "text": "〔川上〕河边。川，河流。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 39
+            },
+            {
+              "text": "〔逝者如斯夫（fú），不舍昼夜〕逝去的一切像河水一样流去，日夜不停。逝，往、离去。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 40
+            },
+            {
+              "text": "〔三军〕指军队。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 41
+            },
+            {
+              "text": "〔夺〕改变。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "j",
+              "is_source_note": false,
+              "order": 42
+            },
+            {
+              "text": "〔匹夫〕指平民中的男子，这里泛指平民百姓。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "k",
+              "is_source_note": false,
+              "order": 43
+            },
+            {
+              "text": "〔子夏（前507—？）〕即卜商，字子夏，春秋末期晋国人，孔子的弟子。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "l",
+              "is_source_note": false,
+              "order": 44
+            },
+            {
+              "text": "〔笃（dǔ）志〕坚定志向。笃，坚定。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "m",
+              "is_source_note": false,
+              "order": 45
+            },
+            {
+              "text": "〔切问而近思〕恳切地发问求教，多思考当前的事情。切，恳切。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "n",
+              "is_source_note": false,
+              "order": 46
+            },
+            {
+              "text": "〔仁〕仁德。",
+              "pdf_page": 71,
+              "textbook_page": 64,
+              "marker": "o",
+              "is_source_note": false,
+              "order": 47
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            69,
+            70,
+            71
+          ],
+          "textbook_pages": [
+            62,
+            63,
+            64
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        }
+      ]
+    },
+    {
+      "id": "7A-16",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第四单元",
+      "lesson_no": 16,
+      "lesson_title": "诫子书",
+      "lesson": "16 诫子书",
+      "section": "课内古诗文",
+      "pdf_pages": [
+        98
+      ],
+      "textbook_pages": [
+        91
+      ],
+      "shared_notes": [],
+      "work_ids": [
+        "7A-16-01"
+      ],
+      "works": [
+        {
+          "id": "7A-16-01",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第四单元",
+          "section": "课内古诗文",
+          "lesson_id": "7A-16",
+          "lesson_no": 16,
+          "lesson_title": "诫子书",
+          "lesson": "16 诫子书",
+          "title": "诫子书",
+          "author": "诸葛亮",
+          "dynasty": "三国",
+          "byline": "诸葛亮",
+          "genre": "文言文",
+          "text": "夫君子之行，静以修身，俭以养德。非淡泊无以明志，非宁静\n无以致远。夫学须静也，才须学也，非学无以广才，非志无以成学。淫慢\n则不能励精，险躁则不能治性。年与时驰，意与日去，遂成枯落，\n多不接世，悲守穷庐，将复何及！",
+          "text_lines": [
+            "夫君子之行，静以修身，俭以养德。非淡泊无以明志，非宁静",
+            "无以致远。夫学须静也，才须学也，非学无以广才，非志无以成学。淫慢",
+            "则不能励精，险躁则不能治性。年与时驰，意与日去，遂成枯落，",
+            "多不接世，悲守穷庐，将复何及！"
+          ],
+          "text_compact": "夫君子之行，静以修身，俭以养德。非淡泊无以明志，非宁静无以致远。夫学须静也，才须学也，非学无以广才，非志无以成学。淫慢则不能励精，险躁则不能治性。年与时驰，意与日去，遂成枯落，多不接世，悲守穷庐，将复何及！",
+          "appreciation": null,
+          "appreciation_lines": [],
+          "appreciation_compact": null,
+          "notes": [
+            {
+              "text": "选自《诸葛亮集·文集》卷一（中华书局2012年版）。诫，告诫、劝勉。子，一般认为是指诸葛亮的儿子诸葛瞻。书，书信。诸葛亮（181—234），字孔明，琅玡阳都（今山东沂南）人，三国时蜀汉政治家、军事家。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔夫（fú）〕助词，用于句首表示将发议论。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔静〕屏除杂念和干扰，宁静专一。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔以〕连词，表示后者是前者的目的。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔淡泊〕内心恬淡，不慕名利。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 5
+            },
+            {
+              "text": "〔无以〕没有什么可以拿来，没办法。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 6
+            },
+            {
+              "text": "〔明志〕明确志向。明，明确、坚定。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 7
+            },
+            {
+              "text": "〔致远〕达到远大目标。致，达到。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 8
+            },
+            {
+              "text": "〔广〕增长。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 9
+            },
+            {
+              "text": "〔淫（yín）慢〕放纵懈怠。淫，放纵。慢，懈怠。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "j",
+              "is_source_note": false,
+              "order": 10
+            },
+            {
+              "text": "〔励精〕振奋精神。励，振奋。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "!1",
+              "is_source_note": false,
+              "order": 11
+            },
+            {
+              "text": "〔险躁〕轻薄浮躁。与上文“宁静”相对而言。险，轻薄。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "!2",
+              "is_source_note": false,
+              "order": 12
+            },
+            {
+              "text": "〔治性〕修养性情。治，修养。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "!3",
+              "is_source_note": false,
+              "order": 13
+            },
+            {
+              "text": "〔年与时驰〕年纪随同时光而疾速逝去。驰，疾行，指迅速逝去。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "!4",
+              "is_source_note": false,
+              "order": 14
+            },
+            {
+              "text": "〔意与日去〕意志随同岁月而丧失。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "!5",
+              "is_source_note": false,
+              "order": 15
+            },
+            {
+              "text": "〔枯落〕凋落，衰残。比喻人年老志衰，没有用处。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "!6",
+              "is_source_note": false,
+              "order": 16
+            },
+            {
+              "text": "〔多不接世〕意思是，大多对社会没有任何贡献。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "!7",
+              "is_source_note": false,
+              "order": 17
+            },
+            {
+              "text": "〔穷庐〕穷困潦倒之人住的陋室。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "!8",
+              "is_source_note": false,
+              "order": 18
+            },
+            {
+              "text": "〔将复何及〕又怎么来得及。",
+              "pdf_page": 98,
+              "textbook_page": 91,
+              "marker": "!9",
+              "is_source_note": false,
+              "order": 19
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            98
+          ],
+          "textbook_pages": [
+            91
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        }
+      ]
+    },
+    {
+      "id": "7A-20",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第五单元",
+      "lesson_no": 20,
+      "lesson_title": "狼",
+      "lesson": "20 狼",
+      "section": "课内古诗文",
+      "pdf_pages": [
+        132,
+        133
+      ],
+      "textbook_pages": [
+        125,
+        126
+      ],
+      "shared_notes": [],
+      "work_ids": [
+        "7A-20-01"
+      ],
+      "works": [
+        {
+          "id": "7A-20-01",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第五单元",
+          "section": "课内古诗文",
+          "lesson_id": "7A-20",
+          "lesson_no": 20,
+          "lesson_title": "狼",
+          "lesson": "20 狼",
+          "title": "狼",
+          "author": "蒲松龄",
+          "dynasty": "清",
+          "byline": "蒲松龄",
+          "genre": "文言文",
+          "text": "一屠晚归，担中肉尽，止有剩骨。途中两狼，缀行甚远。\n屠惧，投以骨。一狼得骨止，一狼仍从。复投之，后狼止而前狼又至。\n骨已尽矣，而两狼之并驱如故。\n屠大窘，恐前后受其敌。顾野有麦场，场主积薪其中，苫蔽成丘。\n屠乃奔倚其下，弛担持刀。狼不敢前，眈眈相向。\n少时，一狼径去，其一犬坐于前。久之，目似瞑，意暇甚。屠\n暴起，以刀劈狼首，又数刀毙之。方欲行，转视积薪后，一狼洞其中，意\n将隧入以攻其后也。身已半入，止露尻尾。屠自后断其股，亦毙之。乃悟\n前狼假寐，盖以诱敌。\n狼亦黠矣，而顷刻两毙，禽兽之变诈几何哉？止增笑耳。",
+          "text_lines": [
+            "一屠晚归，担中肉尽，止有剩骨。途中两狼，缀行甚远。",
+            "屠惧，投以骨。一狼得骨止，一狼仍从。复投之，后狼止而前狼又至。",
+            "骨已尽矣，而两狼之并驱如故。",
+            "屠大窘，恐前后受其敌。顾野有麦场，场主积薪其中，苫蔽成丘。",
+            "屠乃奔倚其下，弛担持刀。狼不敢前，眈眈相向。",
+            "少时，一狼径去，其一犬坐于前。久之，目似瞑，意暇甚。屠",
+            "暴起，以刀劈狼首，又数刀毙之。方欲行，转视积薪后，一狼洞其中，意",
+            "将隧入以攻其后也。身已半入，止露尻尾。屠自后断其股，亦毙之。乃悟",
+            "前狼假寐，盖以诱敌。",
+            "狼亦黠矣，而顷刻两毙，禽兽之变诈几何哉？止增笑耳。"
+          ],
+          "text_compact": "一屠晚归，担中肉尽，止有剩骨。途中两狼，缀行甚远。屠惧，投以骨。一狼得骨止，一狼仍从。复投之，后狼止而前狼又至。骨已尽矣，而两狼之并驱如故。屠大窘，恐前后受其敌。顾野有麦场，场主积薪其中，苫蔽成丘。屠乃奔倚其下，弛担持刀。狼不敢前，眈眈相向。少时，一狼径去，其一犬坐于前。久之，目似瞑，意暇甚。屠暴起，以刀劈狼首，又数刀毙之。方欲行，转视积薪后，一狼洞其中，意将隧入以攻其后也。身已半入，止露尻尾。屠自后断其股，亦毙之。乃悟前狼假寐，盖以诱敌。狼亦黠矣，而顷刻两毙，禽兽之变诈几何哉？止增笑耳。",
+          "appreciation": null,
+          "appreciation_lines": [],
+          "appreciation_compact": null,
+          "notes": [
+            {
+              "text": "选自《聊斋志异》卷六（上海古籍出版社1986年版）。此题下共有三则故事，这里选的是第二则。蒲松龄（1640—1715），字留仙，世称聊斋先生，淄川（今属山东淄博）人，清代文学家。著有文言小说集《聊斋志异》等。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔屠〕屠户。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔止〕仅，只。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔缀（zhuì）行甚远〕跟随着走了很远。缀，跟随。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔投以骨〕把骨头扔给狼。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 5
+            },
+            {
+              "text": "〔从〕跟从。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 6
+            },
+            {
+              "text": "〔两狼之并驱如故〕两只狼像原来一样一起追赶。并，一起。驱，追随、追赶。如故，跟原来一样。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 7
+            },
+            {
+              "text": "〔窘（jiǒng）〕处境困迫，为难。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 8
+            },
+            {
+              "text": "〔受其敌〕遭受它们的攻击。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 9
+            },
+            {
+              "text": "〔顾〕看，视。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "j",
+              "is_source_note": false,
+              "order": 10
+            },
+            {
+              "text": "〔积薪〕堆积柴草。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "k",
+              "is_source_note": false,
+              "order": 11
+            },
+            {
+              "text": "〔苫（shàn）蔽成丘〕覆盖成小山一样。苫蔽，覆盖、遮盖。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "l",
+              "is_source_note": false,
+              "order": 12
+            },
+            {
+              "text": "〔弛〕解除，卸下。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "m",
+              "is_source_note": false,
+              "order": 13
+            },
+            {
+              "text": "〔眈（dān）眈相向〕瞪眼朝着屠户。眈眈，凶狠注视的样子。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "n",
+              "is_source_note": false,
+              "order": 14
+            },
+            {
+              "text": "〔少（shǎo）时〕一会儿。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "o",
+              "is_source_note": false,
+              "order": 15
+            },
+            {
+              "text": "〔径去〕径直离开。径，径直。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "p",
+              "is_source_note": false,
+              "order": 16
+            },
+            {
+              "text": "〔犬坐于前〕像狗似的蹲坐在前面。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "q",
+              "is_source_note": false,
+              "order": 17
+            },
+            {
+              "text": "〔久之〕时间长了。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "r",
+              "is_source_note": false,
+              "order": 18
+            },
+            {
+              "text": "〔瞑（míng）〕闭上眼睛。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "s",
+              "is_source_note": false,
+              "order": 19
+            },
+            {
+              "text": "〔意暇甚〕神情很悠闲。意，这里指神情、态度。暇，从容、悠闲。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "t",
+              "is_source_note": false,
+              "order": 20
+            },
+            {
+              "text": "〔暴〕突然。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "u",
+              "is_source_note": false,
+              "order": 21
+            },
+            {
+              "text": "〔洞其中〕在柴草堆中打洞。洞，洞穴，这里指挖洞。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "v",
+              "is_source_note": false,
+              "order": 22
+            },
+            {
+              "text": "〔隧入〕从通道进入。隧，通道，这里是“从通道”的意思。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "w",
+              "is_source_note": false,
+              "order": 23
+            },
+            {
+              "text": "〔尻（kāo）〕屁股。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "x",
+              "is_source_note": false,
+              "order": 24
+            },
+            {
+              "text": "〔假寐〕假装睡觉。寐，睡觉。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "y",
+              "is_source_note": false,
+              "order": 25
+            },
+            {
+              "text": "〔盖〕表示推测，相当于“大概”。一说承接上文，表示原因、理由。",
+              "pdf_page": 132,
+              "textbook_page": 125,
+              "marker": "z",
+              "is_source_note": false,
+              "order": 26
+            },
+            {
+              "text": "〔黠（xiá）〕狡猾。",
+              "pdf_page": 133,
+              "textbook_page": 126,
+              "marker": "a",
+              "is_source_note": false,
+              "order": 27
+            },
+            {
+              "text": "〔顷刻〕一会儿。",
+              "pdf_page": 133,
+              "textbook_page": 126,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 28
+            },
+            {
+              "text": "〔禽兽之变诈几何哉〕禽兽的诡诈手段能有多",
+              "pdf_page": 133,
+              "textbook_page": 126,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 29
+            },
+            {
+              "text": "〔止增笑耳〕只是增加笑料罢了。",
+              "pdf_page": 133,
+              "textbook_page": 126,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 30
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            132,
+            133
+          ],
+          "textbook_pages": [
+            125,
+            126
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        }
+      ]
+    },
+    {
+      "id": "7A-24",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第六单元",
+      "lesson_no": 24,
+      "lesson_title": "寓言四则",
+      "lesson": "24 寓言四则",
+      "section": "课内古诗文",
+      "pdf_pages": [
+        154,
+        155
+      ],
+      "textbook_pages": [
+        147,
+        148
+      ],
+      "shared_notes": [],
+      "work_ids": [
+        "7A-24-01",
+        "7A-24-02"
+      ],
+      "selection_note": "本课仅收录文言寓言《穿井得一人》《杞人忧天》，不收录《赫耳墨斯和雕像者》《蚊子和狮子》。",
+      "works": [
+        {
+          "id": "7A-24-01",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第六单元",
+          "section": "课内古诗文",
+          "lesson_id": "7A-24",
+          "lesson_no": 24,
+          "lesson_title": "寓言四则",
+          "lesson": "24 寓言四则",
+          "title": "穿井得一人",
+          "author": "吕不韦等",
+          "dynasty": "战国末",
+          "byline": "《吕氏春秋》",
+          "genre": "文言文",
+          "text": "宋之丁氏，家无井而出溉汲，常一人居外。及其家穿井，告人曰：\n“吾穿井得一人。”有闻而传之者曰：“丁氏穿井得一人。”国人道之，闻之\n于宋君。宋君令人问之于丁氏，丁氏对曰：“得一人之使，非得一人于井\n中也。”求闻之若此，不若无闻也。",
+          "text_lines": [
+            "宋之丁氏，家无井而出溉汲，常一人居外。及其家穿井，告人曰：",
+            "“吾穿井得一人。”有闻而传之者曰：“丁氏穿井得一人。”国人道之，闻之",
+            "于宋君。宋君令人问之于丁氏，丁氏对曰：“得一人之使，非得一人于井",
+            "中也。”求闻之若此，不若无闻也。"
+          ],
+          "text_compact": "宋之丁氏，家无井而出溉汲，常一人居外。及其家穿井，告人曰：“吾穿井得一人。”有闻而传之者曰：“丁氏穿井得一人。”国人道之，闻之于宋君。宋君令人问之于丁氏，丁氏对曰：“得一人之使，非得一人于井中也。”求闻之若此，不若无闻也。",
+          "appreciation": null,
+          "appreciation_lines": [],
+          "appreciation_compact": null,
+          "notes": [
+            {
+              "text": "节选自《吕氏春秋·慎行论·察传》（中华书局2012年版）。题目为编者所加。穿，挖掘、开凿。《吕氏春秋》，又称《吕览》，先秦杂家代表著作。战国末秦相吕不韦（？—前235）集合门客共同编写而成。全书二十六卷，分为十二纪、八览、六论，共一百六十篇。",
+              "pdf_page": 154,
+              "textbook_page": 147,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔宋〕周代诸侯国，在今河南商丘一带。",
+              "pdf_page": 154,
+              "textbook_page": 147,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔溉（gài）汲（jí）〕打水浇田。溉，浇灌、灌溉。汲，从井里取水。",
+              "pdf_page": 154,
+              "textbook_page": 147,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔及〕待，等到。",
+              "pdf_page": 154,
+              "textbook_page": 147,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔国人〕指居住在国都中的人。",
+              "pdf_page": 154,
+              "textbook_page": 147,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 5
+            },
+            {
+              "text": "〔道〕讲述。",
+              "pdf_page": 154,
+              "textbook_page": 147,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 6
+            },
+            {
+              "text": "〔闻之于宋君〕向宋国国君报告这件事。闻，听到，这里是“使听到”的意思。",
+              "pdf_page": 154,
+              "textbook_page": 147,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 7
+            },
+            {
+              "text": "〔对〕应答，回答。",
+              "pdf_page": 154,
+              "textbook_page": 147,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 8
+            },
+            {
+              "text": "〔得一人之使〕得到一个人使唤，指得到一个人的劳力。",
+              "pdf_page": 154,
+              "textbook_page": 147,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 9
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            154
+          ],
+          "textbook_pages": [
+            147
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        },
+        {
+          "id": "7A-24-02",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第六单元",
+          "section": "课内古诗文",
+          "lesson_id": "7A-24",
+          "lesson_no": 24,
+          "lesson_title": "寓言四则",
+          "lesson": "24 寓言四则",
+          "title": "杞人忧天",
+          "author": "列御寇（相传）",
+          "dynasty": "战国",
+          "byline": "《列子》",
+          "genre": "文言文",
+          "text": "杞国有人忧天地崩坠，身亡所寄，废寝食者。\n又有忧彼之所忧者，因往晓之，曰：“天，积气耳，亡处亡气。若\n屈伸呼吸，终日在天中行止，奈何忧崩坠乎？”\n其人曰：“天果积气，日月星宿，不当坠耶？”\n晓之者曰：“日月星宿，亦积气中之有光耀者，只使坠，亦不能有所中\n伤。”\n其人曰：“奈地坏何？”\n晓之者曰：“地，积块耳，充塞四虚，亡处亡块。若躇步跐蹈，终日\n在地上行止，奈何忧其坏？”\n其人舍然大喜，晓之者亦舍然大喜。",
+          "text_lines": [
+            "杞国有人忧天地崩坠，身亡所寄，废寝食者。",
+            "又有忧彼之所忧者，因往晓之，曰：“天，积气耳，亡处亡气。若",
+            "屈伸呼吸，终日在天中行止，奈何忧崩坠乎？”",
+            "其人曰：“天果积气，日月星宿，不当坠耶？”",
+            "晓之者曰：“日月星宿，亦积气中之有光耀者，只使坠，亦不能有所中",
+            "伤。”",
+            "其人曰：“奈地坏何？”",
+            "晓之者曰：“地，积块耳，充塞四虚，亡处亡块。若躇步跐蹈，终日",
+            "在地上行止，奈何忧其坏？”",
+            "其人舍然大喜，晓之者亦舍然大喜。"
+          ],
+          "text_compact": "杞国有人忧天地崩坠，身亡所寄，废寝食者。又有忧彼之所忧者，因往晓之，曰：“天，积气耳，亡处亡气。若屈伸呼吸，终日在天中行止，奈何忧崩坠乎？”其人曰：“天果积气，日月星宿，不当坠耶？”晓之者曰：“日月星宿，亦积气中之有光耀者，只使坠，亦不能有所中伤。”其人曰：“奈地坏何？”晓之者曰：“地，积块耳，充塞四虚，亡处亡块。若躇步跐蹈，终日在地上行止，奈何忧其坏？”其人舍然大喜，晓之者亦舍然大喜。",
+          "appreciation": null,
+          "appreciation_lines": [],
+          "appreciation_compact": null,
+          "notes": [
+            {
+              "text": "节选自《列子·天瑞》（《列子集释》，中华书局2013年版）。题目为编者所加。杞，周代诸侯国。《列子》，旧题为列御寇著。据后人考证，可能是晋代人的作品。今本八篇，内容多为民间故事、寓言和神话传说。列御寇，相传是战国时的道家人物，郑国人。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔亡（wú）〕同“无”，没有。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔晓〕告知，开导。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔积气〕聚积的气体。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔若〕你。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 5
+            },
+            {
+              "text": "〔行止〕行动，活动。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 6
+            },
+            {
+              "text": "〔奈何〕为何，为什么。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 7
+            },
+            {
+              "text": "〔只使〕纵使，即使。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 8
+            },
+            {
+              "text": "〔中（zhòng）伤〕伤害。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 9
+            },
+            {
+              "text": "〔积块〕聚积的土块。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "j",
+              "is_source_note": false,
+              "order": 10
+            },
+            {
+              "text": "〔四虚〕四方。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "k",
+              "is_source_note": false,
+              "order": 11
+            },
+            {
+              "text": "〔躇（chú）步跐（cǐ）蹈〕这四个字都是踩、踏的意思。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "l",
+              "is_source_note": false,
+              "order": 12
+            },
+            {
+              "text": "〔舍（shì）然〕消除疑虑的样子。舍，同“释”，解除、消除。",
+              "pdf_page": 155,
+              "textbook_page": 148,
+              "marker": "m",
+              "is_source_note": false,
+              "order": 13
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            155
+          ],
+          "textbook_pages": [
+            148
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        }
+      ]
+    },
+    {
+      "id": "7A-EX1",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第三单元",
+      "lesson_no": null,
+      "lesson_title": "课外古诗词诵读",
+      "lesson": "课外古诗词诵读",
+      "section": "课外古诗词诵读",
+      "pdf_pages": [
+        82,
+        83
+      ],
+      "textbook_pages": [
+        75,
+        76
+      ],
+      "shared_notes": [],
+      "work_ids": [
+        "7A-EX1-01",
+        "7A-EX1-02",
+        "7A-EX1-03",
+        "7A-EX1-04"
+      ],
+      "works": [
+        {
+          "id": "7A-EX1-01",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第三单元",
+          "section": "课外古诗词诵读",
+          "lesson_id": "7A-EX1",
+          "lesson_no": null,
+          "lesson_title": "课外古诗词诵读",
+          "lesson": "课外古诗词诵读",
+          "title": "峨眉山月歌",
+          "author": "李白",
+          "dynasty": "唐",
+          "byline": "李白",
+          "genre": "诗",
+          "text": "峨眉山月半轮秋，影入平羌江水流。\n夜发清溪向三峡，思君不见下渝州。",
+          "text_lines": [
+            "峨眉山月半轮秋，影入平羌江水流。",
+            "夜发清溪向三峡，思君不见下渝州。"
+          ],
+          "text_compact": "峨眉山月半轮秋，影入平羌江水流。夜发清溪向三峡，思君不见下渝州。",
+          "appreciation": "这首诗写于诗人即将离开故乡外出闯荡之时。峨眉山\n头高悬的那半轮秋月，映在江中，仿佛和水一起流动，陪\n伴着诗人远行。夜间乘船从清溪出发，经渝州向三峡进\n发，离友人愈远，就愈加想念。山、月、江水等景致的融\n合变幻，衬托出诗人即将离开故乡时的复杂情感；而五\n个地名连用，造成空间迅速转换之感，让人感觉到行船\n之快，既传达出诗人江行的独特体验，又抒发了对友人\n的思念之情。",
+          "appreciation_lines": [
+            "这首诗写于诗人即将离开故乡外出闯荡之时。峨眉山",
+            "头高悬的那半轮秋月，映在江中，仿佛和水一起流动，陪",
+            "伴着诗人远行。夜间乘船从清溪出发，经渝州向三峡进",
+            "发，离友人愈远，就愈加想念。山、月、江水等景致的融",
+            "合变幻，衬托出诗人即将离开故乡时的复杂情感；而五",
+            "个地名连用，造成空间迅速转换之感，让人感觉到行船",
+            "之快，既传达出诗人江行的独特体验，又抒发了对友人",
+            "的思念之情。"
+          ],
+          "appreciation_compact": "这首诗写于诗人即将离开故乡外出闯荡之时。峨眉山头高悬的那半轮秋月，映在江中，仿佛和水一起流动，陪伴着诗人远行。夜间乘船从清溪出发，经渝州向三峡进发，离友人愈远，就愈加想念。山、月、江水等景致的融合变幻，衬托出诗人即将离开故乡时的复杂情感；而五个地名连用，造成空间迅速转换之感，让人感觉到行船之快，既传达出诗人江行的独特体验，又抒发了对友人的思念之情。",
+          "notes": [
+            {
+              "text": "选自《李白集校注》卷八（上海古籍出版社1980年版）。",
+              "pdf_page": 82,
+              "textbook_page": 75,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔半轮〕半边，半个。",
+              "pdf_page": 82,
+              "textbook_page": 75,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔平羌（qiāng）〕即青衣江，大渡河的支流，位于峨眉山东北。",
+              "pdf_page": 82,
+              "textbook_page": 75,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔发〕出发。",
+              "pdf_page": 82,
+              "textbook_page": 75,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔清溪〕即青溪驿，在今四川犍（qián）为，距峨眉山不远。",
+              "pdf_page": 82,
+              "textbook_page": 75,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 5
+            },
+            {
+              "text": "〔渝州〕今重庆一带。",
+              "pdf_page": 82,
+              "textbook_page": 75,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 6
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            82
+          ],
+          "textbook_pages": [
+            75
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        },
+        {
+          "id": "7A-EX1-02",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第三单元",
+          "section": "课外古诗词诵读",
+          "lesson_id": "7A-EX1",
+          "lesson_no": null,
+          "lesson_title": "课外古诗词诵读",
+          "lesson": "课外古诗词诵读",
+          "title": "江南逢李龟年",
+          "author": "杜甫",
+          "dynasty": "唐",
+          "byline": "杜甫",
+          "genre": "诗",
+          "text": "岐王宅里寻常见，崔九堂前几度闻。\n正是江南好风景，落花时节又逢君。",
+          "text_lines": [
+            "岐王宅里寻常见，崔九堂前几度闻。",
+            "正是江南好风景，落花时节又逢君。"
+          ],
+          "text_compact": "岐王宅里寻常见，崔九堂前几度闻。正是江南好风景，落花时节又逢君。",
+          "appreciation": "“安史之乱”使唐王朝从繁荣昌盛的顶点跌落下来，\n也将人们抛入战乱的深渊。“岐王宅里”“崔九堂前”，都\n是当年名流骚客聚集的场所，一提到这些地点就不免勾起\n人们对过往岁月的美好回忆。诗人当年出入其间，与李龟\n年这样风光无限的乐师常有交往。万万想不到的是，在江\n南暮春时节，年老病衰的诗人竟又和故人重逢！“落花时\n节又逢君”这一句很有名，“落花”寓意甚多，既有个人\n身世之悲，也有对一个繁华时代落幕的慨叹。诗很短，刚\n开头即煞尾，连一句也不愿多说，更让人体味到那种深沉\n的悲哀与感慨。",
+          "appreciation_lines": [
+            "“安史之乱”使唐王朝从繁荣昌盛的顶点跌落下来，",
+            "也将人们抛入战乱的深渊。“岐王宅里”“崔九堂前”，都",
+            "是当年名流骚客聚集的场所，一提到这些地点就不免勾起",
+            "人们对过往岁月的美好回忆。诗人当年出入其间，与李龟",
+            "年这样风光无限的乐师常有交往。万万想不到的是，在江",
+            "南暮春时节，年老病衰的诗人竟又和故人重逢！“落花时",
+            "节又逢君”这一句很有名，“落花”寓意甚多，既有个人",
+            "身世之悲，也有对一个繁华时代落幕的慨叹。诗很短，刚",
+            "开头即煞尾，连一句也不愿多说，更让人体味到那种深沉",
+            "的悲哀与感慨。"
+          ],
+          "appreciation_compact": "“安史之乱”使唐王朝从繁荣昌盛的顶点跌落下来，也将人们抛入战乱的深渊。“岐王宅里”“崔九堂前”，都是当年名流骚客聚集的场所，一提到这些地点就不免勾起人们对过往岁月的美好回忆。诗人当年出入其间，与李龟年这样风光无限的乐师常有交往。万万想不到的是，在江南暮春时节，年老病衰的诗人竟又和故人重逢！“落花时节又逢君”这一句很有名，“落花”寓意甚多，既有个人身世之悲，也有对一个繁华时代落幕的慨叹。诗很短，刚开头即煞尾，连一句也不愿多说，更让人体味到那种深沉的悲哀与感慨。",
+          "notes": [
+            {
+              "text": "选自《杜诗详注》卷二十三（中华书局1979年版）。江南，这里指湖南一带。杜甫和李龟年重逢是在潭州（今湖南长沙）。李龟年，唐玄宗时著名乐师，擅长歌唱。安史之乱后，流落江南。杜甫（712—770），字子美，河南巩县（今河南巩义东）人，唐代诗人。",
+              "pdf_page": 82,
+              "textbook_page": 75,
+              "marker": "g",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔岐王〕唐玄宗的弟弟李范，封岐王。",
+              "pdf_page": 82,
+              "textbook_page": 75,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔寻常〕经常。",
+              "pdf_page": 82,
+              "textbook_page": 75,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔崔九〕指殿中监崔涤，唐玄宗的宠臣。“九”是他的排行。唐代习惯以同曾祖或同祖父兄弟的排行相称。",
+              "pdf_page": 82,
+              "textbook_page": 75,
+              "marker": "j",
+              "is_source_note": false,
+              "order": 4
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            82
+          ],
+          "textbook_pages": [
+            75
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        },
+        {
+          "id": "7A-EX1-03",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第三单元",
+          "section": "课外古诗词诵读",
+          "lesson_id": "7A-EX1",
+          "lesson_no": null,
+          "lesson_title": "课外古诗词诵读",
+          "lesson": "课外古诗词诵读",
+          "title": "行军九日思长安故园",
+          "author": "岑参",
+          "dynasty": "唐",
+          "byline": "岑参",
+          "genre": "诗",
+          "text": "强欲登高去，无人送酒来。\n遥怜故园菊，应傍战场开。",
+          "text_lines": [
+            "强欲登高去，无人送酒来。",
+            "遥怜故园菊，应傍战场开。"
+          ],
+          "text_compact": "强欲登高去，无人送酒来。遥怜故园菊，应傍战场开。",
+          "appreciation": "古人有重阳登高、饮酒、赏菊的风俗，可是处于军\n旅之中，又遭遇战乱，诗人“强欲登高”，感叹“无人送\n酒”，其中的惆怅、凄凉，难以言表。很快，诗人又从这\n种自我感伤中走出来，联想到故园的菊花——它们在沦陷\n的都城，应该是怎样一番景象呢？虽然没有主人欣赏，孤\n寂而凄凉，但也一定不负秋阳，在断壁残垣间竞相绽放。\n欣赏诗歌要特别注意体味核心意象，像诗中的“故园菊”，\n其所负载的意义已经突破了单纯的惜花和思乡，更寄托着\n对饱经战争忧患的人民的同情和对和平的渴望。",
+          "appreciation_lines": [
+            "古人有重阳登高、饮酒、赏菊的风俗，可是处于军",
+            "旅之中，又遭遇战乱，诗人“强欲登高”，感叹“无人送",
+            "酒”，其中的惆怅、凄凉，难以言表。很快，诗人又从这",
+            "种自我感伤中走出来，联想到故园的菊花——它们在沦陷",
+            "的都城，应该是怎样一番景象呢？虽然没有主人欣赏，孤",
+            "寂而凄凉，但也一定不负秋阳，在断壁残垣间竞相绽放。",
+            "欣赏诗歌要特别注意体味核心意象，像诗中的“故园菊”，",
+            "其所负载的意义已经突破了单纯的惜花和思乡，更寄托着",
+            "对饱经战争忧患的人民的同情和对和平的渴望。"
+          ],
+          "appreciation_compact": "古人有重阳登高、饮酒、赏菊的风俗，可是处于军旅之中，又遭遇战乱，诗人“强欲登高”，感叹“无人送酒”，其中的惆怅、凄凉，难以言表。很快，诗人又从这种自我感伤中走出来，联想到故园的菊花——它们在沦陷的都城，应该是怎样一番景象呢？虽然没有主人欣赏，孤寂而凄凉，但也一定不负秋阳，在断壁残垣间竞相绽放。欣赏诗歌要特别注意体味核心意象，像诗中的“故园菊”，其所负载的意义已经突破了单纯的惜花和思乡，更寄托着对饱经战争忧患的人民的同情和对和平的渴望。",
+          "notes": [
+            {
+              "text": "选自《岑参集校注》卷三（上海古籍出版社1981年版）。行军，行营、军营。九日，指农历九月九日重阳节。故园，故乡。原诗题下有小注：“时未收长安。”岑参（约715—770），江陵（今属湖北）人，唐代诗人。",
+              "pdf_page": 83,
+              "textbook_page": 76,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔送酒〕此处化用有关陶渊明的典故。据南朝梁萧统《陶渊明传》记载：陶渊明重阳日在宅边的菊花丛中闷坐，刚好江州刺史王弘送酒来，于是痛饮至醉而归。",
+              "pdf_page": 83,
+              "textbook_page": 76,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔傍〕靠近。",
+              "pdf_page": 83,
+              "textbook_page": 76,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            83
+          ],
+          "textbook_pages": [
+            76
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        },
+        {
+          "id": "7A-EX1-04",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第三单元",
+          "section": "课外古诗词诵读",
+          "lesson_id": "7A-EX1",
+          "lesson_no": null,
+          "lesson_title": "课外古诗词诵读",
+          "lesson": "课外古诗词诵读",
+          "title": "夜上受降城闻笛",
+          "author": "李益",
+          "dynasty": "唐",
+          "byline": "李益",
+          "genre": "诗",
+          "text": "回乐烽前沙似雪，受降城外月如霜。\n不知何处吹芦管，一夜征人尽望乡。",
+          "text_lines": [
+            "回乐烽前沙似雪，受降城外月如霜。",
+            "不知何处吹芦管，一夜征人尽望乡。"
+          ],
+          "text_compact": "回乐烽前沙似雪，受降城外月如霜。不知何处吹芦管，一夜征人尽望乡。",
+          "appreciation": "前两句写夜晚登城远望，但见大漠似雪，月华如霜，\n边城夜色，凄神寒骨。这样的宁静如果不被打破，也许诗\n人可以沉浸其中，体味大漠那亘古的苍茫。可是，就在这\n万籁俱寂的夜里，夜风送来凄凉幽怨的芦笛声，陡然唤醒\n了“征人”的思乡情绪。顿时，一切崇高和悲壮都化作\n了绵绵不绝的乡愁。笛声在扩散，愁思在蔓延，在这样\n一个凄清的夜晚，集体的失眠也不可避免。读时发挥想\n象，沉浸其中，试着体会那种苍凉旷远的意境。",
+          "appreciation_lines": [
+            "前两句写夜晚登城远望，但见大漠似雪，月华如霜，",
+            "边城夜色，凄神寒骨。这样的宁静如果不被打破，也许诗",
+            "人可以沉浸其中，体味大漠那亘古的苍茫。可是，就在这",
+            "万籁俱寂的夜里，夜风送来凄凉幽怨的芦笛声，陡然唤醒",
+            "了“征人”的思乡情绪。顿时，一切崇高和悲壮都化作",
+            "了绵绵不绝的乡愁。笛声在扩散，愁思在蔓延，在这样",
+            "一个凄清的夜晚，集体的失眠也不可避免。读时发挥想",
+            "象，沉浸其中，试着体会那种苍凉旷远的意境。"
+          ],
+          "appreciation_compact": "前两句写夜晚登城远望，但见大漠似雪，月华如霜，边城夜色，凄神寒骨。这样的宁静如果不被打破，也许诗人可以沉浸其中，体味大漠那亘古的苍茫。可是，就在这万籁俱寂的夜里，夜风送来凄凉幽怨的芦笛声，陡然唤醒了“征人”的思乡情绪。顿时，一切崇高和悲壮都化作了绵绵不绝的乡愁。笛声在扩散，愁思在蔓延，在这样一个凄清的夜晚，集体的失眠也不可避免。读时发挥想象，沉浸其中，试着体会那种苍凉旷远的意境。",
+          "notes": [
+            {
+              "text": "选自《李益诗集》（中华书局2014年版）。受降城，指西受降城，故址在今内蒙古巴彦淖尔境内乌加河北岸。一说，指唐代灵州的受降城，故址在今宁夏灵武西南。李益（748—约829），字君虞，陇西姑臧（今甘肃武威）人，唐代诗人。",
+              "pdf_page": 83,
+              "textbook_page": 76,
+              "marker": "d",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔回乐烽〕烽火台名。在西受降城附近。一说，当作“回乐峰”，山峰名，在回乐县（今宁夏灵武西南）。",
+              "pdf_page": 83,
+              "textbook_page": 76,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔征人〕指出征或戍边的军人。",
+              "pdf_page": 83,
+              "textbook_page": 76,
+              "marker": "f",
+              "is_source_note": false,
+              "order": 3
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            83
+          ],
+          "textbook_pages": [
+            76
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        }
+      ]
+    },
+    {
+      "id": "7A-EX2",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第六单元",
+      "lesson_no": null,
+      "lesson_title": "课外古诗词诵读",
+      "lesson": "课外古诗词诵读",
+      "section": "课外古诗词诵读",
+      "pdf_pages": [
+        162,
+        163
+      ],
+      "textbook_pages": [
+        155,
+        156
+      ],
+      "shared_notes": [],
+      "work_ids": [
+        "7A-EX2-01",
+        "7A-EX2-02",
+        "7A-EX2-03",
+        "7A-EX2-04"
+      ],
+      "works": [
+        {
+          "id": "7A-EX2-01",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第六单元",
+          "section": "课外古诗词诵读",
+          "lesson_id": "7A-EX2",
+          "lesson_no": null,
+          "lesson_title": "课外古诗词诵读",
+          "lesson": "课外古诗词诵读",
+          "title": "秋词（其一）",
+          "author": "刘禹锡",
+          "dynasty": "唐",
+          "byline": "刘禹锡",
+          "genre": "诗",
+          "text": "自古逢秋悲寂寥，我言秋日胜春朝。\n晴空一鹤排云上，便引诗情到碧霄。",
+          "text_lines": [
+            "自古逢秋悲寂寥，我言秋日胜春朝。",
+            "晴空一鹤排云上，便引诗情到碧霄。"
+          ],
+          "text_compact": "自古逢秋悲寂寥，我言秋日胜春朝。晴空一鹤排云上，便引诗情到碧霄。",
+          "appreciation": "悲秋是古诗的常见主题。这首诗一反常态，不写悲\n秋，而写爱秋，如此明朗刚健的“秋词”，在古典诗歌\n中是不多见的。诗的前两句，先弃“逢秋悲寂寥”的常\n情，后立“秋日胜春朝”的新见，气势不凡；后两句直\n接推出“证据”——“晴空一鹤排云上”的明丽秋景，\n引出豪迈的诗情。谁能说这不是最完美的“论证”呢？\n仔细品读，约略能感觉到诗中隐含着诗人因支持变法屡\n遭贬谪、愈挫愈奋的豪壮情怀。",
+          "appreciation_lines": [
+            "悲秋是古诗的常见主题。这首诗一反常态，不写悲",
+            "秋，而写爱秋，如此明朗刚健的“秋词”，在古典诗歌",
+            "中是不多见的。诗的前两句，先弃“逢秋悲寂寥”的常",
+            "情，后立“秋日胜春朝”的新见，气势不凡；后两句直",
+            "接推出“证据”——“晴空一鹤排云上”的明丽秋景，",
+            "引出豪迈的诗情。谁能说这不是最完美的“论证”呢？",
+            "仔细品读，约略能感觉到诗中隐含着诗人因支持变法屡",
+            "遭贬谪、愈挫愈奋的豪壮情怀。"
+          ],
+          "appreciation_compact": "悲秋是古诗的常见主题。这首诗一反常态，不写悲秋，而写爱秋，如此明朗刚健的“秋词”，在古典诗歌中是不多见的。诗的前两句，先弃“逢秋悲寂寥”的常情，后立“秋日胜春朝”的新见，气势不凡；后两句直接推出“证据”——“晴空一鹤排云上”的明丽秋景，引出豪迈的诗情。谁能说这不是最完美的“论证”呢？仔细品读，约略能感觉到诗中隐含着诗人因支持变法屡遭贬谪、愈挫愈奋的豪壮情怀。",
+          "notes": [
+            {
+              "text": "选自《刘禹锡集》卷二十六（中华书局1990年版）。此题下共有诗两首，这里选的是第一首。刘禹锡（772—842），字梦得，洛阳（今属河南）人，唐代文学家。",
+              "pdf_page": 162,
+              "textbook_page": 155,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔寂寥〕冷清萧条。",
+              "pdf_page": 162,
+              "textbook_page": 155,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔春朝〕春天。",
+              "pdf_page": 162,
+              "textbook_page": 155,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔排〕推开。",
+              "pdf_page": 162,
+              "textbook_page": 155,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔碧霄〕蓝天。",
+              "pdf_page": 162,
+              "textbook_page": 155,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 5
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            162
+          ],
+          "textbook_pages": [
+            155
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        },
+        {
+          "id": "7A-EX2-02",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第六单元",
+          "section": "课外古诗词诵读",
+          "lesson_id": "7A-EX2",
+          "lesson_no": null,
+          "lesson_title": "课外古诗词诵读",
+          "lesson": "课外古诗词诵读",
+          "title": "夜雨寄北",
+          "author": "李商隐",
+          "dynasty": "唐",
+          "byline": "李商隐",
+          "genre": "诗",
+          "text": "君问归期未有期，巴山夜雨涨秋池。\n何当共剪西窗烛，却话巴山夜雨时。",
+          "text_lines": [
+            "君问归期未有期，巴山夜雨涨秋池。",
+            "何当共剪西窗烛，却话巴山夜雨时。"
+          ],
+          "text_compact": "君问归期未有期，巴山夜雨涨秋池。何当共剪西窗烛，却话巴山夜雨时。",
+          "appreciation": "一封普通的“家书”，几行浅显的诗句，千百年来，\n不知感动了多少人。“问归期”而“未有期”，其中包含\n着太多的苦涩与无奈。诗人在巴蜀羁旅中，在“夜雨涨秋\n池”的环境中，更感到孤独凄凉。接下来笔锋一转，想象\n回家团聚后剪烛西窗、共话今宵的情景，时空交错，虚实\n相生，把眼前的凄苦兑换成未来团聚的欢乐，也在未来的\n欢乐中注入被时间过滤了的“昔日”之苦。这首诗语言朴\n素自然，即兴写来，道出了刹那间情感的曲折变化。",
+          "appreciation_lines": [
+            "一封普通的“家书”，几行浅显的诗句，千百年来，",
+            "不知感动了多少人。“问归期”而“未有期”，其中包含",
+            "着太多的苦涩与无奈。诗人在巴蜀羁旅中，在“夜雨涨秋",
+            "池”的环境中，更感到孤独凄凉。接下来笔锋一转，想象",
+            "回家团聚后剪烛西窗、共话今宵的情景，时空交错，虚实",
+            "相生，把眼前的凄苦兑换成未来团聚的欢乐，也在未来的",
+            "欢乐中注入被时间过滤了的“昔日”之苦。这首诗语言朴",
+            "素自然，即兴写来，道出了刹那间情感的曲折变化。"
+          ],
+          "appreciation_compact": "一封普通的“家书”，几行浅显的诗句，千百年来，不知感动了多少人。“问归期”而“未有期”，其中包含着太多的苦涩与无奈。诗人在巴蜀羁旅中，在“夜雨涨秋池”的环境中，更感到孤独凄凉。接下来笔锋一转，想象回家团聚后剪烛西窗、共话今宵的情景，时空交错，虚实相生，把眼前的凄苦兑换成未来团聚的欢乐，也在未来的欢乐中注入被时间过滤了的“昔日”之苦。这首诗语言朴素自然，即兴写来，道出了刹那间情感的曲折变化。",
+          "notes": [
+            {
+              "text": "选自《李商隐诗歌集解》第三册（中华书局2004年版）。寄北，当时诗人在巴蜀，妻子在长安，所以说“寄北”。李商隐（约813—约858），字义山，号玉谿生，怀州河内（今河南沁阳）人，唐代诗人。",
+              "pdf_page": 162,
+              "textbook_page": 155,
+              "marker": "f",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔巴山〕泛指川东一带的山。川东一带古属巴国。",
+              "pdf_page": 162,
+              "textbook_page": 155,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔何当〕何时将要。",
+              "pdf_page": 162,
+              "textbook_page": 155,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔却话〕回头说，追述。",
+              "pdf_page": 162,
+              "textbook_page": 155,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 4
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            162
+          ],
+          "textbook_pages": [
+            155
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        },
+        {
+          "id": "7A-EX2-03",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第六单元",
+          "section": "课外古诗词诵读",
+          "lesson_id": "7A-EX2",
+          "lesson_no": null,
+          "lesson_title": "课外古诗词诵读",
+          "lesson": "课外古诗词诵读",
+          "title": "十一月四日风雨大作（其二）",
+          "author": "陆游",
+          "dynasty": "南宋",
+          "byline": "陆游",
+          "genre": "诗",
+          "text": "僵卧孤村不自哀，尚思为国戍轮台。\n夜阑卧听风吹雨，铁马冰河入梦来。",
+          "text_lines": [
+            "僵卧孤村不自哀，尚思为国戍轮台。",
+            "夜阑卧听风吹雨，铁马冰河入梦来。"
+          ],
+          "text_compact": "僵卧孤村不自哀，尚思为国戍轮台。夜阑卧听风吹雨，铁马冰河入梦来。",
+          "appreciation": "诗以“僵卧孤村”开篇，写出风雨夜老人凄凉的处\n境。但这不是诗人所要强调的意趣，“不自哀”才是他\n要坚持的信念。不以衰老自弃的诗人，内心燃烧着为国\n戍边的志愿。他静听着窗外肆虐的风雨，并把这些音响\n编入梦境，成为为国征战的铁骑踏冰之声。这是何等悲\n壮！诗人曾自称平生写“夜雨”的诗篇最多，这首诗的\n特别之处是借写风雨梦境，抒发那感人至深的报国之志\n和忧国忧民的拳拳之心。",
+          "appreciation_lines": [
+            "诗以“僵卧孤村”开篇，写出风雨夜老人凄凉的处",
+            "境。但这不是诗人所要强调的意趣，“不自哀”才是他",
+            "要坚持的信念。不以衰老自弃的诗人，内心燃烧着为国",
+            "戍边的志愿。他静听着窗外肆虐的风雨，并把这些音响",
+            "编入梦境，成为为国征战的铁骑踏冰之声。这是何等悲",
+            "壮！诗人曾自称平生写“夜雨”的诗篇最多，这首诗的",
+            "特别之处是借写风雨梦境，抒发那感人至深的报国之志",
+            "和忧国忧民的拳拳之心。"
+          ],
+          "appreciation_compact": "诗以“僵卧孤村”开篇，写出风雨夜老人凄凉的处境。但这不是诗人所要强调的意趣，“不自哀”才是他要坚持的信念。不以衰老自弃的诗人，内心燃烧着为国戍边的志愿。他静听着窗外肆虐的风雨，并把这些音响编入梦境，成为为国征战的铁骑踏冰之声。这是何等悲壮！诗人曾自称平生写“夜雨”的诗篇最多，这首诗的特别之处是借写风雨梦境，抒发那感人至深的报国之志和忧国忧民的拳拳之心。",
+          "notes": [
+            {
+              "text": "选自《剑南诗稿校注》卷二十六（上海古籍出版社1985年版）。此题下共有诗两首，这里选的是第二首。陆游（1125—1210），字务观，号放翁，越州山阴（今浙江绍兴）人，南宋诗人。",
+              "pdf_page": 163,
+              "textbook_page": 156,
+              "marker": "a",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔僵卧〕躺卧不起，形容老病。",
+              "pdf_page": 163,
+              "textbook_page": 156,
+              "marker": "b",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔戍轮台〕指守卫边关。戍，守卫。轮台，古地名，在今新疆轮台南，汉王朝曾在这里驻兵屯守，这里代指边关。",
+              "pdf_page": 163,
+              "textbook_page": 156,
+              "marker": "c",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔夜阑（lán）〕夜将尽。",
+              "pdf_page": 163,
+              "textbook_page": 156,
+              "marker": "d",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔铁马〕披着铁甲的战马。",
+              "pdf_page": 163,
+              "textbook_page": 156,
+              "marker": "e",
+              "is_source_note": false,
+              "order": 5
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            163
+          ],
+          "textbook_pages": [
+            156
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        },
+        {
+          "id": "7A-EX2-04",
+          "volume": "七年级上册",
+          "volume_code": "七上",
+          "unit": "第六单元",
+          "section": "课外古诗词诵读",
+          "lesson_id": "7A-EX2",
+          "lesson_no": null,
+          "lesson_title": "课外古诗词诵读",
+          "lesson": "课外古诗词诵读",
+          "title": "潼关",
+          "author": "谭嗣同",
+          "dynasty": "清",
+          "byline": "谭嗣同",
+          "genre": "诗",
+          "text": "终古高云簇此城，秋风吹散马蹄声。\n河流大野犹嫌束，山入潼关不解平。",
+          "text_lines": [
+            "终古高云簇此城，秋风吹散马蹄声。",
+            "河流大野犹嫌束，山入潼关不解平。"
+          ],
+          "text_compact": "终古高云簇此城，秋风吹散马蹄声。河流大野犹嫌束，山入潼关不解平。",
+          "appreciation": "谭嗣同写这首诗时才十多岁，当时随父赴甘肃上任，\n途经陕西潼关，被北方特有的壮阔的风景所震撼，欣然\n命笔。首句写高云簇拥古城，不言高而高度自见，异峰\n突起，令人神往。下一句写清脆的马蹄声被猎猎秋风吹\n散，又显出孤城的寂寥与辽远。第三句笔锋一转，写\n“河流大野”，不说其奔腾壮阔，而说其“犹嫌”拘束。\n末句写秦岭山脉入潼关之态势，不说其巍峨险峻，而说\n其桀骜不驯，再也不知何谓平坦。这两句写山水，是诗\n人感觉中的山，感觉中的水，把山水写活了，读来有冲\n击力，能让人强烈感受到诗人渴望冲决罗网、勇往直前、\n追求个性解放的少年意气。",
+          "appreciation_lines": [
+            "谭嗣同写这首诗时才十多岁，当时随父赴甘肃上任，",
+            "途经陕西潼关，被北方特有的壮阔的风景所震撼，欣然",
+            "命笔。首句写高云簇拥古城，不言高而高度自见，异峰",
+            "突起，令人神往。下一句写清脆的马蹄声被猎猎秋风吹",
+            "散，又显出孤城的寂寥与辽远。第三句笔锋一转，写",
+            "“河流大野”，不说其奔腾壮阔，而说其“犹嫌”拘束。",
+            "末句写秦岭山脉入潼关之态势，不说其巍峨险峻，而说",
+            "其桀骜不驯，再也不知何谓平坦。这两句写山水，是诗",
+            "人感觉中的山，感觉中的水，把山水写活了，读来有冲",
+            "击力，能让人强烈感受到诗人渴望冲决罗网、勇往直前、",
+            "追求个性解放的少年意气。"
+          ],
+          "appreciation_compact": "谭嗣同写这首诗时才十多岁，当时随父赴甘肃上任，途经陕西潼关，被北方特有的壮阔的风景所震撼，欣然命笔。首句写高云簇拥古城，不言高而高度自见，异峰突起，令人神往。下一句写清脆的马蹄声被猎猎秋风吹散，又显出孤城的寂寥与辽远。第三句笔锋一转，写“河流大野”，不说其奔腾壮阔，而说其“犹嫌”拘束。末句写秦岭山脉入潼关之态势，不说其巍峨险峻，而说其桀骜不驯，再也不知何谓平坦。这两句写山水，是诗人感觉中的山，感觉中的水，把山水写活了，读来有冲击力，能让人强烈感受到诗人渴望冲决罗网、勇往直前、追求个性解放的少年意气。",
+          "notes": [
+            {
+              "text": "选自《谭嗣同全集》上册（中华书局1981年版）。谭嗣同（1865—1898），字复生，号壮飞，湖南浏阳人，清末维新派政治家、思想家，戊戌变法“六君子”之一。潼关，在今陕西潼关北，关城临黄河，依秦岭，当山西、陕西、河南三省要冲，历来为军事重地。",
+              "pdf_page": 163,
+              "textbook_page": 156,
+              "marker": "f",
+              "is_source_note": true,
+              "order": 1
+            },
+            {
+              "text": "〔终古〕久远。",
+              "pdf_page": 163,
+              "textbook_page": 156,
+              "marker": "g",
+              "is_source_note": false,
+              "order": 2
+            },
+            {
+              "text": "〔簇〕簇拥。",
+              "pdf_page": 163,
+              "textbook_page": 156,
+              "marker": "h",
+              "is_source_note": false,
+              "order": 3
+            },
+            {
+              "text": "〔束〕拘束。",
+              "pdf_page": 163,
+              "textbook_page": 156,
+              "marker": "i",
+              "is_source_note": false,
+              "order": 4
+            },
+            {
+              "text": "〔山入潼关〕指秦岭山脉进入潼关（以西）。",
+              "pdf_page": 163,
+              "textbook_page": 156,
+              "marker": "j",
+              "is_source_note": false,
+              "order": 5
+            }
+          ],
+          "lesson_shared_notes": [],
+          "pdf_pages": [
+            163
+          ],
+          "textbook_pages": [
+            156
+          ],
+          "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+          "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+          "extraction": "PDF文字层（未整书OCR）"
+        }
+      ]
+    }
+  ],
+  "edition": "根据2022年版课程标准修订",
+  "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "source_pdf_sha256": "92003697bcff163f6cfbd9e5b402cfc46d23526621c56a5c4b949960ebc3bcde",
+  "source_pdf_page_count": 166,
+  "extraction_method": "PDF文字层结构化抽取；仅处理古诗文相关页面，未做OCR",
+  "counts": {
+    "lessons": 8,
+    "works": 19,
+    "work_notes": 200,
+    "shared_notes": 1,
+    "notes": 201,
+    "appreciations": 8,
+    "body_characters": 1743,
+    "appreciation_characters": 1621,
+    "note_characters": 5355,
+    "textbook_pages": 17,
+    "sections": {
+      "课内古诗文": 11,
+      "课外古诗词诵读": 8
+    }
+  },
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-20",
+  "name": "统编版初中语文古诗文（含教材注释）"
+}

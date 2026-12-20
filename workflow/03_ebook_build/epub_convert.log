@@ -1,0 +1,47 @@
+Conversion options changed from defaults:
+  extra_css: 'source/review.css'
+  level3_toc: '//h:h3'
+  disable_font_rescaling: True
+  use_auto_toc: True
+  output_profile: 'tablet'
+  cover: '/Users/pengyingqi/古诗文提取工作/复习电子书/source/封面.jpg'
+  toc_title: '目录'
+  authors: '教材原文整理'
+  language: 'zh-CN'
+  chapter: '//h:h1'
+  level1_toc: '//h:h1'
+  level2_toc: '//h:h2'
+  epub_version: '3'
+  title: '统编版初中语文古诗文复习'
+  page_breaks_before: '//h:h1'
+1% 將輸入轉換為HTML格式...
+InputFormatPlugin: HTML Input running
+on /Users/pengyingqi/古诗文提取工作/复习电子书/source/统编版初中语文古诗文复习.html
+Building file list...
+Normalizing filename cases
+Rewriting HTML links
+34% 正在對電子書本進行轉換...
+Merging user specified metadata...
+Detecting structure...
+	Detected chapter: 使用说明
+	Detected chapter: 七年级上册
+	Detected chapter: 七年级下册
+	Detected chapter: 八年级上册
+	Detected chapter: 八年级下册
+	Detected chapter: 九年级上册
+	Detected chapter: 九年级下册
+Auto generated TOC with 151 entries.
+Flattening CSS and remapping font sizes...
+Source base font size is 10.80000pt
+Removing fake margins...
+Cleaning up manifest...
+Trimming unused files from manifest...
+Creating EPUB Output...
+67% 執行 EPUB Output 外掛
+Splitting markup on page breaks and flow limits, if any...
+	Looking for large trees in Tong%20Bian%20Ban%20Chu%20Zhong%20Yu%20Wen%20Gu%20Shi%20Wen%20Fu%20Xi.html...
+	No large trees found
+	Split into 7 parts
+Upgrading to EPUB 3...
+EPUB output written to /Users/pengyingqi/古诗文提取工作/复习电子书/统编版初中语文古诗文复习.epub
+將輸出儲存到   /Users/pengyingqi/古诗文提取工作/复习电子书/统编版初中语文古诗文复习.epub

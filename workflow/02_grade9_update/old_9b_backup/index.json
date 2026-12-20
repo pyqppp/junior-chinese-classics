@@ -1,0 +1,3204 @@
+{
+  "schema_version": "1.0.0",
+  "name": "统编版初中语文古诗文（含教材注释）",
+  "generated_at": "2026-12-20",
+  "description": "从统编版初中语文六册教材PDF中抽取的课内古诗文及课外古诗词诵读正文、教材注释和赏析。",
+  "source_directory": "/Volumes/ArmorATD/学校学习文件/1-电子课本/初中/语文/统编版",
+  "counts": {
+    "volumes": 6,
+    "lessons": 58,
+    "works": 133,
+    "notes": 1963,
+    "work_notes": 1958,
+    "shared_notes": 5,
+    "appreciations": 48,
+    "body_characters": 19071,
+    "appreciation_characters": 9329,
+    "note_characters": 51195
+  },
+  "schema_file": "schema.json",
+  "readme": "README.md",
+  "validation_report": "校验报告.json",
+  "files": {
+    "all_json": "全六册.json",
+    "jsonl": "works.jsonl",
+    "markdown_files": [
+      "七年级上册.md",
+      "七年级下册.md",
+      "八年级上册.md",
+      "八年级下册.md",
+      "九年级上册.md",
+      "九年级下册.md"
+    ],
+    "json_files": [
+      "七年级上册.json",
+      "七年级下册.json",
+      "八年级上册.json",
+      "八年级下册.json",
+      "九年级上册.json",
+      "九年级下册.json"
+    ]
+  },
+  "volumes": [
+    {
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "edition": "根据2022年版课程标准修订",
+      "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+      "source_pdf_page_count": 166,
+      "json_file": "七年级上册.json",
+      "markdown_file": "七年级上册.md",
+      "counts": {
+        "lessons": 8,
+        "works": 19,
+        "work_notes": 200,
+        "shared_notes": 1,
+        "notes": 201,
+        "appreciations": 8,
+        "body_characters": 1743,
+        "appreciation_characters": 1621,
+        "note_characters": 5355,
+        "textbook_pages": 17,
+        "sections": {
+          "课内古诗文": 11,
+          "课外古诗词诵读": 8
+        }
+      }
+    },
+    {
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "edition": "根据2022年版课程标准修订",
+      "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+      "source_pdf_page_count": 186,
+      "json_file": "七年级下册.json",
+      "markdown_file": "七年级下册.md",
+      "counts": {
+        "lessons": 8,
+        "works": 19,
+        "work_notes": 215,
+        "shared_notes": 0,
+        "notes": 215,
+        "appreciations": 8,
+        "body_characters": 1771,
+        "appreciation_characters": 1598,
+        "note_characters": 6198,
+        "textbook_pages": 18,
+        "sections": {
+          "课内古诗文": 11,
+          "课外古诗词诵读": 8
+        }
+      }
+    },
+    {
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "edition": "根据2022年版课程标准修订",
+      "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+      "source_pdf_page_count": 174,
+      "json_file": "八年级上册.json",
+      "markdown_file": "八年级上册.md",
+      "counts": {
+        "lessons": 10,
+        "works": 27,
+        "work_notes": 332,
+        "shared_notes": 1,
+        "notes": 333,
+        "appreciations": 8,
+        "body_characters": 2766,
+        "appreciation_characters": 1586,
+        "note_characters": 9594,
+        "textbook_pages": 23,
+        "sections": {
+          "课内古诗文": 19,
+          "课外古诗词诵读": 8
+        }
+      }
+    },
+    {
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "edition": "根据2022年版课程标准修订",
+      "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+      "source_pdf_page_count": 167,
+      "json_file": "八年级下册.json",
+      "markdown_file": "八年级下册.md",
+      "counts": {
+        "lessons": 10,
+        "works": 21,
+        "work_notes": 308,
+        "shared_notes": 3,
+        "notes": 311,
+        "appreciations": 8,
+        "body_characters": 3002,
+        "appreciation_characters": 1608,
+        "note_characters": 7386,
+        "textbook_pages": 22,
+        "sections": {
+          "课内古诗文": 13,
+          "课外古诗词诵读": 8
+        }
+      }
+    },
+    {
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "edition": "根据2022年版课程标准修订",
+      "source_pdf": "（根据2022年版课程标准修订）义务教育教科书·语文九年级上册.pdf",
+      "source_pdf_page_count": 170,
+      "json_file": "九年级上册.json",
+      "markdown_file": "九年级上册.md",
+      "counts": {
+        "lessons": 11,
+        "works": 23,
+        "work_notes": 444,
+        "shared_notes": 0,
+        "notes": 444,
+        "appreciations": 8,
+        "body_characters": 4625,
+        "appreciation_characters": 1338,
+        "note_characters": 11245,
+        "textbook_pages": 30,
+        "sections": {
+          "课内古诗文": 15,
+          "课外古诗词诵读": 8
+        }
+      }
+    },
+    {
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "edition": "统编版（源PDF文件名未标注2022年修订）",
+      "source_pdf": "义务教育教科书·语文九年级下册.pdf",
+      "source_pdf_page_count": 158,
+      "json_file": "九年级下册.json",
+      "markdown_file": "九年级下册.md",
+      "counts": {
+        "lessons": 11,
+        "works": 24,
+        "work_notes": 459,
+        "shared_notes": 0,
+        "notes": 459,
+        "appreciations": 8,
+        "body_characters": 5164,
+        "appreciation_characters": 1578,
+        "note_characters": 11417,
+        "textbook_pages": 29,
+        "sections": {
+          "课内古诗文": 16,
+          "课外古诗词诵读": 8
+        }
+      }
+    }
+  ],
+  "works": [
+    {
+      "id": "7A-04-01",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第一单元",
+      "section": "课内古诗文",
+      "lesson_id": "7A-04",
+      "lesson": "4 古代诗歌四首",
+      "title": "观沧海",
+      "author": "曹操",
+      "dynasty": "东汉末",
+      "genre": "诗",
+      "pdf_pages": [
+        22
+      ],
+      "textbook_pages": [
+        15
+      ],
+      "has_appreciation": false,
+      "note_count": 7,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-04-02",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第一单元",
+      "section": "课内古诗文",
+      "lesson_id": "7A-04",
+      "lesson": "4 古代诗歌四首",
+      "title": "次北固山下",
+      "author": "王湾",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        23
+      ],
+      "textbook_pages": [
+        16
+      ],
+      "has_appreciation": false,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-04-03",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第一单元",
+      "section": "课内古诗文",
+      "lesson_id": "7A-04",
+      "lesson": "4 古代诗歌四首",
+      "title": "闻王昌龄左迁龙标遥有此寄",
+      "author": "李白",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        23
+      ],
+      "textbook_pages": [
+        16
+      ],
+      "has_appreciation": false,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-04-04",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第一单元",
+      "section": "课内古诗文",
+      "lesson_id": "7A-04",
+      "lesson": "4 古代诗歌四首",
+      "title": "天净沙·秋思",
+      "author": "马致远",
+      "dynasty": "元",
+      "genre": "曲",
+      "pdf_pages": [
+        24
+      ],
+      "textbook_pages": [
+        17
+      ],
+      "has_appreciation": false,
+      "note_count": 4,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-08-01",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第二单元",
+      "section": "课内古诗文",
+      "lesson_id": "7A-08",
+      "lesson": "8 《世说新语》二则",
+      "title": "咏雪",
+      "author": "刘义庆（组织编写）",
+      "dynasty": "南朝宋",
+      "genre": "文言文",
+      "pdf_pages": [
+        41
+      ],
+      "textbook_pages": [
+        34
+      ],
+      "has_appreciation": false,
+      "note_count": 13,
+      "shared_note_count": 1
+    },
+    {
+      "id": "7A-08-02",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第二单元",
+      "section": "课内古诗文",
+      "lesson_id": "7A-08",
+      "lesson": "8 《世说新语》二则",
+      "title": "陈太丘与友期行",
+      "author": "刘义庆（组织编写）",
+      "dynasty": "南朝宋",
+      "genre": "文言文",
+      "pdf_pages": [
+        42
+      ],
+      "textbook_pages": [
+        35
+      ],
+      "has_appreciation": false,
+      "note_count": 11,
+      "shared_note_count": 1
+    },
+    {
+      "id": "7A-12-01",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "7A-12",
+      "lesson": "12 《论语》十二章",
+      "title": "《论语》十二章",
+      "author": "孔子弟子及再传弟子",
+      "dynasty": "春秋战国",
+      "genre": "文言文",
+      "pdf_pages": [
+        69,
+        70,
+        71
+      ],
+      "textbook_pages": [
+        62,
+        63,
+        64
+      ],
+      "has_appreciation": false,
+      "note_count": 47,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-16-01",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第四单元",
+      "section": "课内古诗文",
+      "lesson_id": "7A-16",
+      "lesson": "16 诫子书",
+      "title": "诫子书",
+      "author": "诸葛亮",
+      "dynasty": "三国",
+      "genre": "文言文",
+      "pdf_pages": [
+        98
+      ],
+      "textbook_pages": [
+        91
+      ],
+      "has_appreciation": false,
+      "note_count": 19,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-20-01",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第五单元",
+      "section": "课内古诗文",
+      "lesson_id": "7A-20",
+      "lesson": "20 狼",
+      "title": "狼",
+      "author": "蒲松龄",
+      "dynasty": "清",
+      "genre": "文言文",
+      "pdf_pages": [
+        132,
+        133
+      ],
+      "textbook_pages": [
+        125,
+        126
+      ],
+      "has_appreciation": false,
+      "note_count": 30,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-24-01",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "7A-24",
+      "lesson": "24 寓言四则",
+      "title": "穿井得一人",
+      "author": "吕不韦等",
+      "dynasty": "战国末",
+      "genre": "文言文",
+      "pdf_pages": [
+        154
+      ],
+      "textbook_pages": [
+        147
+      ],
+      "has_appreciation": false,
+      "note_count": 9,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-24-02",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "7A-24",
+      "lesson": "24 寓言四则",
+      "title": "杞人忧天",
+      "author": "列御寇（相传）",
+      "dynasty": "战国",
+      "genre": "文言文",
+      "pdf_pages": [
+        155
+      ],
+      "textbook_pages": [
+        148
+      ],
+      "has_appreciation": false,
+      "note_count": 13,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-EX1-01",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "峨眉山月歌",
+      "author": "李白",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        82
+      ],
+      "textbook_pages": [
+        75
+      ],
+      "has_appreciation": true,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-EX1-02",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "江南逢李龟年",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        82
+      ],
+      "textbook_pages": [
+        75
+      ],
+      "has_appreciation": true,
+      "note_count": 4,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-EX1-03",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "行军九日思长安故园",
+      "author": "岑参",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        83
+      ],
+      "textbook_pages": [
+        76
+      ],
+      "has_appreciation": true,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-EX1-04",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "夜上受降城闻笛",
+      "author": "李益",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        83
+      ],
+      "textbook_pages": [
+        76
+      ],
+      "has_appreciation": true,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-EX2-01",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "秋词（其一）",
+      "author": "刘禹锡",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        162
+      ],
+      "textbook_pages": [
+        155
+      ],
+      "has_appreciation": true,
+      "note_count": 5,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-EX2-02",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "夜雨寄北",
+      "author": "李商隐",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        162
+      ],
+      "textbook_pages": [
+        155
+      ],
+      "has_appreciation": true,
+      "note_count": 4,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-EX2-03",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "十一月四日风雨大作（其二）",
+      "author": "陆游",
+      "dynasty": "南宋",
+      "genre": "诗",
+      "pdf_pages": [
+        163
+      ],
+      "textbook_pages": [
+        156
+      ],
+      "has_appreciation": true,
+      "note_count": 5,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7A-EX2-04",
+      "volume": "七年级上册",
+      "volume_code": "七上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "潼关",
+      "author": "谭嗣同",
+      "dynasty": "清",
+      "genre": "诗",
+      "pdf_pages": [
+        163
+      ],
+      "textbook_pages": [
+        156
+      ],
+      "has_appreciation": true,
+      "note_count": 5,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-04-01",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第一单元",
+      "section": "课内古诗文",
+      "lesson_id": "7B-04",
+      "lesson": "4 孙权劝学",
+      "title": "孙权劝学",
+      "author": "司马光（主编）",
+      "dynasty": "北宋",
+      "genre": "文言文",
+      "pdf_pages": [
+        27,
+        28
+      ],
+      "textbook_pages": [
+        20,
+        21
+      ],
+      "has_appreciation": false,
+      "note_count": 25,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-09-01",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第二单元",
+      "section": "课内古诗文",
+      "lesson_id": "7B-09",
+      "lesson": "9 木兰诗",
+      "title": "木兰诗",
+      "author": "佚名",
+      "dynasty": "北朝",
+      "genre": "诗",
+      "pdf_pages": [
+        53,
+        54,
+        55
+      ],
+      "textbook_pages": [
+        46,
+        47,
+        48
+      ],
+      "has_appreciation": false,
+      "note_count": 42,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-13-01",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "7B-13",
+      "lesson": "13 卖油翁",
+      "title": "卖油翁",
+      "author": "欧阳修",
+      "dynasty": "北宋",
+      "genre": "文言文",
+      "pdf_pages": [
+        89,
+        90
+      ],
+      "textbook_pages": [
+        82,
+        83
+      ],
+      "has_appreciation": false,
+      "note_count": 20,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-17-01",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第四单元",
+      "section": "课内古诗文",
+      "lesson_id": "7B-17",
+      "lesson": "17 短文两篇",
+      "title": "陋室铭",
+      "author": "刘禹锡",
+      "dynasty": "唐",
+      "genre": "文言文",
+      "pdf_pages": [
+        118
+      ],
+      "textbook_pages": [
+        111
+      ],
+      "has_appreciation": false,
+      "note_count": 15,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-17-02",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第四单元",
+      "section": "课内古诗文",
+      "lesson_id": "7B-17",
+      "lesson": "17 短文两篇",
+      "title": "爱莲说",
+      "author": "周敦颐",
+      "dynasty": "北宋",
+      "genre": "文言文",
+      "pdf_pages": [
+        119
+      ],
+      "textbook_pages": [
+        112
+      ],
+      "has_appreciation": false,
+      "note_count": 20,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-21-01",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第五单元",
+      "section": "课内古诗文",
+      "lesson_id": "7B-21",
+      "lesson": "21 古代诗歌五首",
+      "title": "登幽州台歌",
+      "author": "陈子昂",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        140
+      ],
+      "textbook_pages": [
+        133
+      ],
+      "has_appreciation": false,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-21-02",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第五单元",
+      "section": "课内古诗文",
+      "lesson_id": "7B-21",
+      "lesson": "21 古代诗歌五首",
+      "title": "望岳",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        141
+      ],
+      "textbook_pages": [
+        134
+      ],
+      "has_appreciation": false,
+      "note_count": 9,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-21-03",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第五单元",
+      "section": "课内古诗文",
+      "lesson_id": "7B-21",
+      "lesson": "21 古代诗歌五首",
+      "title": "登飞来峰",
+      "author": "王安石",
+      "dynasty": "北宋",
+      "genre": "诗",
+      "pdf_pages": [
+        141
+      ],
+      "textbook_pages": [
+        134
+      ],
+      "has_appreciation": false,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-21-04",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第五单元",
+      "section": "课内古诗文",
+      "lesson_id": "7B-21",
+      "lesson": "21 古代诗歌五首",
+      "title": "游山西村",
+      "author": "陆游",
+      "dynasty": "南宋",
+      "genre": "诗",
+      "pdf_pages": [
+        142
+      ],
+      "textbook_pages": [
+        135
+      ],
+      "has_appreciation": false,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-21-05",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第五单元",
+      "section": "课内古诗文",
+      "lesson_id": "7B-21",
+      "lesson": "21 古代诗歌五首",
+      "title": "己亥杂诗（其五）",
+      "author": "龚自珍",
+      "dynasty": "清",
+      "genre": "诗",
+      "pdf_pages": [
+        142
+      ],
+      "textbook_pages": [
+        135
+      ],
+      "has_appreciation": false,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-25-01",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "7B-25",
+      "lesson": "25 活板",
+      "title": "活板",
+      "author": "沈括",
+      "dynasty": "北宋",
+      "genre": "文言文",
+      "pdf_pages": [
+        176,
+        177
+      ],
+      "textbook_pages": [
+        169,
+        170
+      ],
+      "has_appreciation": false,
+      "note_count": 29,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-EX1-01",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "竹里馆",
+      "author": "王维",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        100
+      ],
+      "textbook_pages": [
+        93
+      ],
+      "has_appreciation": true,
+      "note_count": 4,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-EX1-02",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "春夜洛城闻笛",
+      "author": "李白",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        100
+      ],
+      "textbook_pages": [
+        93
+      ],
+      "has_appreciation": true,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-EX1-03",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "逢入京使",
+      "author": "岑参",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        101
+      ],
+      "textbook_pages": [
+        94
+      ],
+      "has_appreciation": true,
+      "note_count": 5,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-EX1-04",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "晚春",
+      "author": "韩愈",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        101
+      ],
+      "textbook_pages": [
+        94
+      ],
+      "has_appreciation": true,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-EX2-01",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "泊秦淮",
+      "author": "杜牧",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        181
+      ],
+      "textbook_pages": [
+        174
+      ],
+      "has_appreciation": true,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-EX2-02",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "贾生",
+      "author": "李商隐",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        181
+      ],
+      "textbook_pages": [
+        174
+      ],
+      "has_appreciation": true,
+      "note_count": 10,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-EX2-03",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "过松源晨炊漆公店（其五）",
+      "author": "杨万里",
+      "dynasty": "南宋",
+      "genre": "诗",
+      "pdf_pages": [
+        182
+      ],
+      "textbook_pages": [
+        175
+      ],
+      "has_appreciation": true,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "7B-EX2-04",
+      "volume": "七年级下册",
+      "volume_code": "七下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "7B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "约客",
+      "author": "赵师秀",
+      "dynasty": "南宋",
+      "genre": "诗",
+      "pdf_pages": [
+        182
+      ],
+      "textbook_pages": [
+        175
+      ],
+      "has_appreciation": true,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-11-01",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-11",
+      "lesson": "11 三峡",
+      "title": "三峡",
+      "author": "郦道元",
+      "dynasty": "北魏",
+      "genre": "文言文",
+      "pdf_pages": [
+        69,
+        70
+      ],
+      "textbook_pages": [
+        62,
+        63
+      ],
+      "has_appreciation": false,
+      "note_count": 32,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-12-01",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-12",
+      "lesson": "12 短文二篇",
+      "title": "答谢中书书",
+      "author": "陶弘景",
+      "dynasty": "南朝梁",
+      "genre": "文言文",
+      "pdf_pages": [
+        71
+      ],
+      "textbook_pages": [
+        64
+      ],
+      "has_appreciation": false,
+      "note_count": 9,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-12-02",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-12",
+      "lesson": "12 短文二篇",
+      "title": "记承天寺夜游",
+      "author": "苏轼",
+      "dynasty": "北宋",
+      "genre": "文言文",
+      "pdf_pages": [
+        72
+      ],
+      "textbook_pages": [
+        65
+      ],
+      "has_appreciation": false,
+      "note_count": 9,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-13-01",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-13",
+      "lesson": "13 与朱元思书",
+      "title": "与朱元思书",
+      "author": "吴均",
+      "dynasty": "南朝梁",
+      "genre": "文言文",
+      "pdf_pages": [
+        74,
+        75
+      ],
+      "textbook_pages": [
+        67,
+        68
+      ],
+      "has_appreciation": false,
+      "note_count": 22,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-14-01",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-14",
+      "lesson": "14 唐诗五首",
+      "title": "野望",
+      "author": "王绩",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        76
+      ],
+      "textbook_pages": [
+        69
+      ],
+      "has_appreciation": false,
+      "note_count": 7,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-14-02",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-14",
+      "lesson": "14 唐诗五首",
+      "title": "黄鹤楼",
+      "author": "崔颢",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        77
+      ],
+      "textbook_pages": [
+        70
+      ],
+      "has_appreciation": false,
+      "note_count": 9,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-14-03",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-14",
+      "lesson": "14 唐诗五首",
+      "title": "使至塞上",
+      "author": "王维",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        77
+      ],
+      "textbook_pages": [
+        70
+      ],
+      "has_appreciation": false,
+      "note_count": 11,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-14-04",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-14",
+      "lesson": "14 唐诗五首",
+      "title": "渡荆门送别",
+      "author": "李白",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        78
+      ],
+      "textbook_pages": [
+        71
+      ],
+      "has_appreciation": false,
+      "note_count": 8,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-14-05",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-14",
+      "lesson": "14 唐诗五首",
+      "title": "钱塘湖春行",
+      "author": "白居易",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        78
+      ],
+      "textbook_pages": [
+        71
+      ],
+      "has_appreciation": false,
+      "note_count": 7,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-23-01",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-23",
+      "lesson": "23 《孟子》三章",
+      "title": "得道多助，失道寡助",
+      "author": "孟子及其弟子",
+      "dynasty": "战国",
+      "genre": "文言文",
+      "pdf_pages": [
+        151,
+        152
+      ],
+      "textbook_pages": [
+        144,
+        145
+      ],
+      "has_appreciation": false,
+      "note_count": 13,
+      "shared_note_count": 1
+    },
+    {
+      "id": "8A-23-02",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-23",
+      "lesson": "23 《孟子》三章",
+      "title": "富贵不能淫",
+      "author": "孟子及其弟子",
+      "dynasty": "战国",
+      "genre": "文言文",
+      "pdf_pages": [
+        152
+      ],
+      "textbook_pages": [
+        145
+      ],
+      "has_appreciation": false,
+      "note_count": 19,
+      "shared_note_count": 1
+    },
+    {
+      "id": "8A-23-03",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-23",
+      "lesson": "23 《孟子》三章",
+      "title": "生于忧患，死于安乐",
+      "author": "孟子及其弟子",
+      "dynasty": "战国",
+      "genre": "文言文",
+      "pdf_pages": [
+        153
+      ],
+      "textbook_pages": [
+        146
+      ],
+      "has_appreciation": false,
+      "note_count": 20,
+      "shared_note_count": 1
+    },
+    {
+      "id": "8A-24-01",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-24",
+      "lesson": "24 愚公移山",
+      "title": "愚公移山",
+      "author": "列御寇（相传）",
+      "dynasty": "战国",
+      "genre": "文言文",
+      "pdf_pages": [
+        155,
+        156
+      ],
+      "textbook_pages": [
+        148,
+        149
+      ],
+      "has_appreciation": false,
+      "note_count": 50,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-25-01",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-25",
+      "lesson": "25 周亚夫军细柳",
+      "title": "周亚夫军细柳",
+      "author": "司马迁",
+      "dynasty": "西汉",
+      "genre": "文言文",
+      "pdf_pages": [
+        158,
+        159
+      ],
+      "textbook_pages": [
+        151,
+        152
+      ],
+      "has_appreciation": false,
+      "note_count": 31,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-26-01",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-26",
+      "lesson": "26 诗词五首",
+      "title": "饮酒（其五）",
+      "author": "陶渊明",
+      "dynasty": "东晋",
+      "genre": "诗",
+      "pdf_pages": [
+        161
+      ],
+      "textbook_pages": [
+        154
+      ],
+      "has_appreciation": false,
+      "note_count": 8,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-26-02",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-26",
+      "lesson": "26 诗词五首",
+      "title": "春望",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        162
+      ],
+      "textbook_pages": [
+        155
+      ],
+      "has_appreciation": false,
+      "note_count": 7,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-26-03",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-26",
+      "lesson": "26 诗词五首",
+      "title": "雁门太守行",
+      "author": "李贺",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        162
+      ],
+      "textbook_pages": [
+        155
+      ],
+      "has_appreciation": false,
+      "note_count": 8,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-26-04",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-26",
+      "lesson": "26 诗词五首",
+      "title": "赤壁",
+      "author": "杜牧",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        163
+      ],
+      "textbook_pages": [
+        156
+      ],
+      "has_appreciation": false,
+      "note_count": 8,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-26-05",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8A-26",
+      "lesson": "26 诗词五首",
+      "title": "渔家傲",
+      "author": "李清照",
+      "dynasty": "宋",
+      "genre": "词",
+      "pdf_pages": [
+        163
+      ],
+      "textbook_pages": [
+        156
+      ],
+      "has_appreciation": false,
+      "note_count": 11,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-EX1-01",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "庭中有奇树",
+      "author": "佚名",
+      "dynasty": "东汉",
+      "genre": "诗",
+      "pdf_pages": [
+        88
+      ],
+      "textbook_pages": [
+        81
+      ],
+      "has_appreciation": true,
+      "note_count": 8,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-EX1-02",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "龟虽寿",
+      "author": "曹操",
+      "dynasty": "东汉末",
+      "genre": "诗",
+      "pdf_pages": [
+        88
+      ],
+      "textbook_pages": [
+        81
+      ],
+      "has_appreciation": true,
+      "note_count": 9,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-EX1-03",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "赠从弟（其二）",
+      "author": "刘桢",
+      "dynasty": "东汉末",
+      "genre": "诗",
+      "pdf_pages": [
+        89
+      ],
+      "textbook_pages": [
+        82
+      ],
+      "has_appreciation": true,
+      "note_count": 5,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-EX1-04",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "梁甫行",
+      "author": "曹植",
+      "dynasty": "三国魏",
+      "genre": "诗",
+      "pdf_pages": [
+        89
+      ],
+      "textbook_pages": [
+        82
+      ],
+      "has_appreciation": true,
+      "note_count": 8,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-EX2-01",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "浣溪沙",
+      "author": "晏殊",
+      "dynasty": "北宋",
+      "genre": "词",
+      "pdf_pages": [
+        170
+      ],
+      "textbook_pages": [
+        163
+      ],
+      "has_appreciation": true,
+      "note_count": 1,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-EX2-02",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "采桑子",
+      "author": "欧阳修",
+      "dynasty": "北宋",
+      "genre": "词",
+      "pdf_pages": [
+        170
+      ],
+      "textbook_pages": [
+        163
+      ],
+      "has_appreciation": true,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-EX2-03",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "相见欢",
+      "author": "朱敦儒",
+      "dynasty": "南宋",
+      "genre": "词",
+      "pdf_pages": [
+        171
+      ],
+      "textbook_pages": [
+        164
+      ],
+      "has_appreciation": true,
+      "note_count": 5,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8A-EX2-04",
+      "volume": "八年级上册",
+      "volume_code": "八上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "如梦令",
+      "author": "李清照",
+      "dynasty": "宋",
+      "genre": "词",
+      "pdf_pages": [
+        171
+      ],
+      "textbook_pages": [
+        164
+      ],
+      "has_appreciation": true,
+      "note_count": 4,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-09-01",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-09",
+      "lesson": "9 桃花源记",
+      "title": "桃花源记",
+      "author": "陶渊明",
+      "dynasty": "东晋",
+      "genre": "文言文",
+      "pdf_pages": [
+        69,
+        71
+      ],
+      "textbook_pages": [
+        62,
+        64
+      ],
+      "has_appreciation": false,
+      "note_count": 45,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-10-01",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-10",
+      "lesson": "10 小石潭记",
+      "title": "小石潭记",
+      "author": "柳宗元",
+      "dynasty": "唐",
+      "genre": "文言文",
+      "pdf_pages": [
+        73,
+        74
+      ],
+      "textbook_pages": [
+        66,
+        67
+      ],
+      "has_appreciation": false,
+      "note_count": 28,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-11-01",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-11",
+      "lesson": "11 核舟记",
+      "title": "核舟记",
+      "author": "魏学洢",
+      "dynasty": "明末",
+      "genre": "文言文",
+      "pdf_pages": [
+        75,
+        76,
+        77
+      ],
+      "textbook_pages": [
+        68,
+        69,
+        70
+      ],
+      "has_appreciation": false,
+      "note_count": 47,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-12-01",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-12",
+      "lesson": "12 《诗经》二首",
+      "title": "关雎",
+      "author": "佚名",
+      "dynasty": "先秦",
+      "genre": "诗",
+      "pdf_pages": [
+        78
+      ],
+      "textbook_pages": [
+        71
+      ],
+      "has_appreciation": false,
+      "note_count": 15,
+      "shared_note_count": 1
+    },
+    {
+      "id": "8B-12-02",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-12",
+      "lesson": "12 《诗经》二首",
+      "title": "蒹葭",
+      "author": "佚名",
+      "dynasty": "先秦",
+      "genre": "诗",
+      "pdf_pages": [
+        79
+      ],
+      "textbook_pages": [
+        72
+      ],
+      "has_appreciation": false,
+      "note_count": 17,
+      "shared_note_count": 1
+    },
+    {
+      "id": "8B-21-01",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-21",
+      "lesson": "21 《庄子》二则",
+      "title": "北冥有鱼",
+      "author": "庄子",
+      "dynasty": "战国",
+      "genre": "文言文",
+      "pdf_pages": [
+        141,
+        142
+      ],
+      "textbook_pages": [
+        134,
+        135
+      ],
+      "has_appreciation": false,
+      "note_count": 14,
+      "shared_note_count": 1
+    },
+    {
+      "id": "8B-21-02",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-21",
+      "lesson": "21 《庄子》二则",
+      "title": "庄子与惠子游于濠梁之上",
+      "author": "庄子",
+      "dynasty": "战国",
+      "genre": "文言文",
+      "pdf_pages": [
+        142
+      ],
+      "textbook_pages": [
+        135
+      ],
+      "has_appreciation": false,
+      "note_count": 5,
+      "shared_note_count": 1
+    },
+    {
+      "id": "8B-22-01",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-22",
+      "lesson": "22 《礼记》二则",
+      "title": "虽有嘉肴",
+      "author": "戴圣（相传编订）",
+      "dynasty": "西汉",
+      "genre": "文言文",
+      "pdf_pages": [
+        144
+      ],
+      "textbook_pages": [
+        137
+      ],
+      "has_appreciation": false,
+      "note_count": 7,
+      "shared_note_count": 1
+    },
+    {
+      "id": "8B-22-02",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-22",
+      "lesson": "22 《礼记》二则",
+      "title": "大道之行也",
+      "author": "戴圣（相传编订）",
+      "dynasty": "西汉",
+      "genre": "文言文",
+      "pdf_pages": [
+        145
+      ],
+      "textbook_pages": [
+        138
+      ],
+      "has_appreciation": false,
+      "note_count": 17,
+      "shared_note_count": 1
+    },
+    {
+      "id": "8B-23-01",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-23",
+      "lesson": "23 马说",
+      "title": "马说",
+      "author": "韩愈",
+      "dynasty": "唐",
+      "genre": "文言文",
+      "pdf_pages": [
+        147,
+        148
+      ],
+      "textbook_pages": [
+        140,
+        141
+      ],
+      "has_appreciation": false,
+      "note_count": 17,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-24-01",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-24",
+      "lesson": "24 唐诗三首",
+      "title": "石壕吏",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        149
+      ],
+      "textbook_pages": [
+        142
+      ],
+      "has_appreciation": false,
+      "note_count": 13,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-24-02",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-24",
+      "lesson": "24 唐诗三首",
+      "title": "茅屋为秋风所破歌",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        150
+      ],
+      "textbook_pages": [
+        143
+      ],
+      "has_appreciation": false,
+      "note_count": 17,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-24-03",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "8B-24",
+      "lesson": "24 唐诗三首",
+      "title": "卖炭翁",
+      "author": "白居易",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        151
+      ],
+      "textbook_pages": [
+        144
+      ],
+      "has_appreciation": false,
+      "note_count": 19,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-EX1-01",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "式微",
+      "author": "佚名",
+      "dynasty": "先秦",
+      "genre": "诗",
+      "pdf_pages": [
+        88
+      ],
+      "textbook_pages": [
+        81
+      ],
+      "has_appreciation": true,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-EX1-02",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "子衿",
+      "author": "佚名",
+      "dynasty": "先秦",
+      "genre": "诗",
+      "pdf_pages": [
+        88
+      ],
+      "textbook_pages": [
+        81
+      ],
+      "has_appreciation": true,
+      "note_count": 7,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-EX1-03",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "送杜少府之任蜀州",
+      "author": "王勃",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        89
+      ],
+      "textbook_pages": [
+        82
+      ],
+      "has_appreciation": true,
+      "note_count": 7,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-EX1-04",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "望洞庭湖上张丞相",
+      "author": "孟浩然",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        89
+      ],
+      "textbook_pages": [
+        82
+      ],
+      "has_appreciation": true,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-EX2-01",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "题破山寺后禅院",
+      "author": "常建",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        163
+      ],
+      "textbook_pages": [
+        156
+      ],
+      "has_appreciation": true,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-EX2-02",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "送友人",
+      "author": "李白",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        163
+      ],
+      "textbook_pages": [
+        156
+      ],
+      "has_appreciation": true,
+      "note_count": 4,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-EX2-03",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "卜算子·黄州定慧院寓居作",
+      "author": "苏轼",
+      "dynasty": "北宋",
+      "genre": "词",
+      "pdf_pages": [
+        164
+      ],
+      "textbook_pages": [
+        157
+      ],
+      "has_appreciation": true,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "8B-EX2-04",
+      "volume": "八年级下册",
+      "volume_code": "八下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "8B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "卜算子·咏梅",
+      "author": "陆游",
+      "dynasty": "南宋",
+      "genre": "词",
+      "pdf_pages": [
+        164
+      ],
+      "textbook_pages": [
+        157
+      ],
+      "has_appreciation": true,
+      "note_count": 5,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-11-01",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-11",
+      "lesson": "11 岳阳楼记",
+      "title": "岳阳楼记",
+      "author": "范仲淹",
+      "dynasty": "北宋",
+      "genre": "文言文",
+      "pdf_pages": [
+        57,
+        58,
+        59
+      ],
+      "textbook_pages": [
+        50,
+        51,
+        52
+      ],
+      "has_appreciation": false,
+      "note_count": 50,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-12-01",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-12",
+      "lesson": "12 醉翁亭记",
+      "title": "醉翁亭记",
+      "author": "欧阳修",
+      "dynasty": "北宋",
+      "genre": "文言文",
+      "pdf_pages": [
+        60,
+        61,
+        62
+      ],
+      "textbook_pages": [
+        53,
+        54,
+        55
+      ],
+      "has_appreciation": false,
+      "note_count": 32,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-13-01",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-13",
+      "lesson": "13 湖心亭看雪",
+      "title": "湖心亭看雪",
+      "author": "张岱",
+      "dynasty": "明末清初",
+      "genre": "文言文",
+      "pdf_pages": [
+        63,
+        64
+      ],
+      "textbook_pages": [
+        56,
+        57
+      ],
+      "has_appreciation": false,
+      "note_count": 11,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-14-01",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-14",
+      "lesson": "14 诗词三首",
+      "title": "行路难（其一）",
+      "author": "李白",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        65
+      ],
+      "textbook_pages": [
+        58
+      ],
+      "has_appreciation": false,
+      "note_count": 9,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-14-02",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-14",
+      "lesson": "14 诗词三首",
+      "title": "酬乐天扬州初逢席上见赠",
+      "author": "刘禹锡",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        66
+      ],
+      "textbook_pages": [
+        59
+      ],
+      "has_appreciation": false,
+      "note_count": 8,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-14-03",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-14",
+      "lesson": "14 诗词三首",
+      "title": "水调歌头",
+      "author": "苏轼",
+      "dynasty": "北宋",
+      "genre": "词",
+      "pdf_pages": [
+        67
+      ],
+      "textbook_pages": [
+        60
+      ],
+      "has_appreciation": false,
+      "note_count": 12,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-23-01",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-23",
+      "lesson": "23 曹刿论战",
+      "title": "曹刿论战",
+      "author": "左丘明（相传）",
+      "dynasty": "春秋",
+      "genre": "文言文",
+      "pdf_pages": [
+        143,
+        144
+      ],
+      "textbook_pages": [
+        136,
+        137
+      ],
+      "has_appreciation": false,
+      "note_count": 38,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-24-01",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-24",
+      "lesson": "24 邹忌讽齐王纳谏",
+      "title": "邹忌讽齐王纳谏",
+      "author": "刘向（编订）",
+      "dynasty": "西汉",
+      "genre": "文言文",
+      "pdf_pages": [
+        146,
+        147
+      ],
+      "textbook_pages": [
+        139,
+        140
+      ],
+      "has_appreciation": false,
+      "note_count": 28,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-25-01",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-25",
+      "lesson": "25 陈涉世家",
+      "title": "陈涉世家",
+      "author": "司马迁",
+      "dynasty": "西汉",
+      "genre": "文言文",
+      "pdf_pages": [
+        149,
+        150,
+        151,
+        152
+      ],
+      "textbook_pages": [
+        142,
+        143,
+        144,
+        145
+      ],
+      "has_appreciation": false,
+      "note_count": 84,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-26-01",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-26",
+      "lesson": "26 出师表",
+      "title": "出师表",
+      "author": "诸葛亮",
+      "dynasty": "三国",
+      "genre": "文言文",
+      "pdf_pages": [
+        153,
+        154,
+        155
+      ],
+      "textbook_pages": [
+        146,
+        147,
+        148
+      ],
+      "has_appreciation": false,
+      "note_count": 75,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-27-01",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-27",
+      "lesson": "27 诗词曲五首",
+      "title": "十五从军征",
+      "author": "佚名",
+      "dynasty": "汉",
+      "genre": "诗",
+      "pdf_pages": [
+        157
+      ],
+      "textbook_pages": [
+        150
+      ],
+      "has_appreciation": false,
+      "note_count": 13,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-27-02",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-27",
+      "lesson": "27 诗词曲五首",
+      "title": "白雪歌送武判官归京",
+      "author": "岑参",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        158
+      ],
+      "textbook_pages": [
+        151
+      ],
+      "has_appreciation": false,
+      "note_count": 16,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-27-03",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-27",
+      "lesson": "27 诗词曲五首",
+      "title": "南乡子·登京口北固亭有怀",
+      "author": "辛弃疾",
+      "dynasty": "南宋",
+      "genre": "词",
+      "pdf_pages": [
+        158
+      ],
+      "textbook_pages": [
+        151
+      ],
+      "has_appreciation": false,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-27-04",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-27",
+      "lesson": "27 诗词曲五首",
+      "title": "过零丁洋",
+      "author": "文天祥",
+      "dynasty": "南宋",
+      "genre": "诗",
+      "pdf_pages": [
+        159
+      ],
+      "textbook_pages": [
+        152
+      ],
+      "has_appreciation": false,
+      "note_count": 10,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-27-05",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9A-27",
+      "lesson": "27 诗词曲五首",
+      "title": "山坡羊·潼关怀古",
+      "author": "张养浩",
+      "dynasty": "元",
+      "genre": "曲",
+      "pdf_pages": [
+        160
+      ],
+      "textbook_pages": [
+        153
+      ],
+      "has_appreciation": false,
+      "note_count": 5,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-EX1-01",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "月夜忆舍弟",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        72
+      ],
+      "textbook_pages": [
+        65
+      ],
+      "has_appreciation": true,
+      "note_count": 5,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-EX1-02",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "长沙过贾谊宅",
+      "author": "刘长卿",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        72
+      ],
+      "textbook_pages": [
+        65
+      ],
+      "has_appreciation": true,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-EX1-03",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "左迁至蓝关示侄孙湘",
+      "author": "韩愈",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        73
+      ],
+      "textbook_pages": [
+        66
+      ],
+      "has_appreciation": true,
+      "note_count": 9,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-EX1-04",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9A-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "商山早行",
+      "author": "温庭筠",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        73
+      ],
+      "textbook_pages": [
+        66
+      ],
+      "has_appreciation": true,
+      "note_count": 7,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-EX2-01",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "咸阳城东楼",
+      "author": "许浑",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        166
+      ],
+      "textbook_pages": [
+        159
+      ],
+      "has_appreciation": true,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-EX2-02",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "无题",
+      "author": "李商隐",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        166
+      ],
+      "textbook_pages": [
+        159
+      ],
+      "has_appreciation": true,
+      "note_count": 7,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-EX2-03",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "浣溪沙",
+      "author": "秦观",
+      "dynasty": "北宋",
+      "genre": "词",
+      "pdf_pages": [
+        167
+      ],
+      "textbook_pages": [
+        160
+      ],
+      "has_appreciation": true,
+      "note_count": 4,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9A-EX2-04",
+      "volume": "九年级上册",
+      "volume_code": "九上",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9A-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "丑奴儿·书博山道中壁",
+      "author": "辛弃疾",
+      "dynasty": "南宋",
+      "genre": "词",
+      "pdf_pages": [
+        167
+      ],
+      "textbook_pages": [
+        160
+      ],
+      "has_appreciation": true,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-09-01",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-09",
+      "lesson": "9 鱼我所欲也",
+      "title": "鱼我所欲也",
+      "author": "孟子及其弟子",
+      "dynasty": "战国",
+      "genre": "文言文",
+      "pdf_pages": [
+        55,
+        56
+      ],
+      "textbook_pages": [
+        48,
+        49
+      ],
+      "has_appreciation": false,
+      "note_count": 22,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-10-01",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-10",
+      "lesson": "10 唐雎不辱使命",
+      "title": "唐雎不辱使命",
+      "author": "刘向（编订）",
+      "dynasty": "西汉",
+      "genre": "文言文",
+      "pdf_pages": [
+        58,
+        59
+      ],
+      "textbook_pages": [
+        51,
+        52
+      ],
+      "has_appreciation": false,
+      "note_count": 28,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-11-01",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-11",
+      "lesson": "11 送东阳马生序",
+      "title": "送东阳马生序",
+      "author": "宋濂",
+      "dynasty": "明",
+      "genre": "文言文",
+      "pdf_pages": [
+        61,
+        62,
+        63
+      ],
+      "textbook_pages": [
+        54,
+        55,
+        56
+      ],
+      "has_appreciation": false,
+      "note_count": 59,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-12-01",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-12",
+      "lesson": "12 词四首",
+      "title": "渔家傲·秋思",
+      "author": "范仲淹",
+      "dynasty": "北宋",
+      "genre": "词",
+      "pdf_pages": [
+        64
+      ],
+      "textbook_pages": [
+        57
+      ],
+      "has_appreciation": false,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-12-02",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-12",
+      "lesson": "12 词四首",
+      "title": "江城子·密州出猎",
+      "author": "苏轼",
+      "dynasty": "北宋",
+      "genre": "词",
+      "pdf_pages": [
+        65
+      ],
+      "textbook_pages": [
+        58
+      ],
+      "has_appreciation": false,
+      "note_count": 13,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-12-03",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-12",
+      "lesson": "12 词四首",
+      "title": "破阵子·为陈同甫赋壮词以寄之",
+      "author": "辛弃疾",
+      "dynasty": "南宋",
+      "genre": "词",
+      "pdf_pages": [
+        66
+      ],
+      "textbook_pages": [
+        59
+      ],
+      "has_appreciation": false,
+      "note_count": 10,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-12-04",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第三单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-12",
+      "lesson": "12 词四首",
+      "title": "满江红",
+      "author": "秋瑾",
+      "dynasty": "清末",
+      "genre": "词",
+      "pdf_pages": [
+        67
+      ],
+      "textbook_pages": [
+        60
+      ],
+      "has_appreciation": false,
+      "note_count": 12,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-20-01",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-20",
+      "lesson": "20 曹刿论战",
+      "title": "曹刿论战",
+      "author": "左丘明（相传）",
+      "dynasty": "春秋",
+      "genre": "文言文",
+      "pdf_pages": [
+        131,
+        132
+      ],
+      "textbook_pages": [
+        124,
+        125
+      ],
+      "has_appreciation": false,
+      "note_count": 39,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-21-01",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-21",
+      "lesson": "21 邹忌讽齐王纳谏",
+      "title": "邹忌讽齐王纳谏",
+      "author": "刘向（编订）",
+      "dynasty": "西汉",
+      "genre": "文言文",
+      "pdf_pages": [
+        134,
+        135
+      ],
+      "textbook_pages": [
+        127,
+        128
+      ],
+      "has_appreciation": false,
+      "note_count": 27,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-22-01",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-22",
+      "lesson": "22 陈涉世家",
+      "title": "陈涉世家",
+      "author": "司马迁",
+      "dynasty": "西汉",
+      "genre": "文言文",
+      "pdf_pages": [
+        136,
+        137,
+        138
+      ],
+      "textbook_pages": [
+        129,
+        130,
+        131
+      ],
+      "has_appreciation": false,
+      "note_count": 84,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-23-01",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-23",
+      "lesson": "23 出师表",
+      "title": "出师表",
+      "author": "诸葛亮",
+      "dynasty": "三国",
+      "genre": "文言文",
+      "pdf_pages": [
+        140,
+        141,
+        142
+      ],
+      "textbook_pages": [
+        133,
+        134,
+        135
+      ],
+      "has_appreciation": false,
+      "note_count": 70,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-24-01",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-24",
+      "lesson": "24 诗词曲五首",
+      "title": "十五从军征",
+      "author": "佚名",
+      "dynasty": "汉",
+      "genre": "诗",
+      "pdf_pages": [
+        144
+      ],
+      "textbook_pages": [
+        137
+      ],
+      "has_appreciation": false,
+      "note_count": 14,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-24-02",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-24",
+      "lesson": "24 诗词曲五首",
+      "title": "白雪歌送武判官归京",
+      "author": "岑参",
+      "dynasty": "唐",
+      "genre": "诗",
+      "pdf_pages": [
+        145
+      ],
+      "textbook_pages": [
+        138
+      ],
+      "has_appreciation": false,
+      "note_count": 18,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-24-03",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-24",
+      "lesson": "24 诗词曲五首",
+      "title": "南乡子·登京口北固亭有怀",
+      "author": "辛弃疾",
+      "dynasty": "南宋",
+      "genre": "词",
+      "pdf_pages": [
+        145
+      ],
+      "textbook_pages": [
+        138
+      ],
+      "has_appreciation": false,
+      "note_count": 6,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-24-04",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-24",
+      "lesson": "24 诗词曲五首",
+      "title": "过零丁洋",
+      "author": "文天祥",
+      "dynasty": "南宋",
+      "genre": "诗",
+      "pdf_pages": [
+        146
+      ],
+      "textbook_pages": [
+        139
+      ],
+      "has_appreciation": false,
+      "note_count": 11,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-24-05",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课内古诗文",
+      "lesson_id": "9B-24",
+      "lesson": "24 诗词曲五首",
+      "title": "山坡羊·潼关怀古",
+      "author": "张养浩",
+      "dynasty": "元",
+      "genre": "曲",
+      "pdf_pages": [
+        147
+      ],
+      "textbook_pages": [
+        140
+      ],
+      "has_appreciation": false,
+      "note_count": 5,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-EX1-01",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "定风波",
+      "author": "苏轼",
+      "dynasty": "北宋",
+      "genre": "词",
+      "pdf_pages": [
+        76
+      ],
+      "textbook_pages": [
+        69
+      ],
+      "has_appreciation": true,
+      "note_count": 8,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-EX1-02",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "临江仙·夜登小阁，忆洛中旧游",
+      "author": "陈与义",
+      "dynasty": "宋",
+      "genre": "词",
+      "pdf_pages": [
+        76
+      ],
+      "textbook_pages": [
+        69
+      ],
+      "has_appreciation": true,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-EX1-03",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "太常引·建康中秋夜为吕叔潜赋",
+      "author": "辛弃疾",
+      "dynasty": "南宋",
+      "genre": "词",
+      "pdf_pages": [
+        77
+      ],
+      "textbook_pages": [
+        70
+      ],
+      "has_appreciation": true,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-EX1-04",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第三单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9B-EX1",
+      "lesson": "课外古诗词诵读",
+      "title": "浣溪沙",
+      "author": "纳兰性德",
+      "dynasty": "清",
+      "genre": "词",
+      "pdf_pages": [
+        77
+      ],
+      "textbook_pages": [
+        70
+      ],
+      "has_appreciation": true,
+      "note_count": 4,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-EX2-01",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "南安军",
+      "author": "文天祥",
+      "dynasty": "南宋",
+      "genre": "诗",
+      "pdf_pages": [
+        154
+      ],
+      "textbook_pages": [
+        147
+      ],
+      "has_appreciation": true,
+      "note_count": 3,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-EX2-02",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "别云间",
+      "author": "夏完淳",
+      "dynasty": "明末",
+      "genre": "诗",
+      "pdf_pages": [
+        154
+      ],
+      "textbook_pages": [
+        147
+      ],
+      "has_appreciation": true,
+      "note_count": 5,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-EX2-03",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "山坡羊·骊山怀古",
+      "author": "张养浩",
+      "dynasty": "元",
+      "genre": "曲",
+      "pdf_pages": [
+        155
+      ],
+      "textbook_pages": [
+        148
+      ],
+      "has_appreciation": true,
+      "note_count": 4,
+      "shared_note_count": 0
+    },
+    {
+      "id": "9B-EX2-04",
+      "volume": "九年级下册",
+      "volume_code": "九下",
+      "unit": "第六单元",
+      "section": "课外古诗词诵读",
+      "lesson_id": "9B-EX2",
+      "lesson": "课外古诗词诵读",
+      "title": "朝天子·咏喇叭",
+      "author": "王磐",
+      "dynasty": "明",
+      "genre": "曲",
+      "pdf_pages": [
+        155
+      ],
+      "textbook_pages": [
+        148
+      ],
+      "has_appreciation": true,
+      "note_count": 5,
+      "shared_note_count": 0
+    }
+  ]
+}

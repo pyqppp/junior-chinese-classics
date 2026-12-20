@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.0.0",
+  "data_version": "1.1.0",
+  "checked_at": "2026-12-20",
+  "status": "passed",
+  "summary": {
+    "volumes": 6,
+    "lessons": 53,
+    "works": 124,
+    "notes": 1687,
+    "appreciation_works": 48,
+    "text_chars": 16309,
+    "appreciation_chars": 9325,
+    "note_chars": 45319
+  },
+  "validation": {
+    "automated_checks_total": 9086,
+    "automated_checks_passed": 9086,
+    "automated_checks_failed": 0,
+    "checks_summary": [
+      "六册、53个板块、124篇作品、1687条注释、48篇赏析与更新后的来源清单一致",
+      "124个作品ID和53个板块ID唯一；每课work_ids与works一致；体裁和板块计数与作品对象一致",
+      "正文/赏析的text、text_lines、compact三字段逐字一致；逐条注释非空、无换行、order连续",
+      "前五册 textbook_pages = pdf_pages - 7；新版九下图片PDF的17个正文/注释/赏析相关页两套页码相等",
+      "新版九下为6个板块、15篇作品、183条注释、8篇赏析；旧版9B-20至9B-24共9篇已不在九下数据中",
+      "修订记录记录了旧版24篇→新版15篇的删并关系和正文/赏析/注释的改动篇目",
+      "未混入被删除的旧九下第六单元9篇；未混入赫耳墨斯、蚊子、伊索等被排除的现代寓言内容",
+      "未混入预习、思考探究、积累拓展、阅读提示等课文附属板块；每条作品均有author、dynasty、genre、title"
+    ],
+    "page_offset": "前五册：textbook_page = pdf_page - 7。新版九下图片PDF：相关页 pdf_page = textbook_page，例如52–64、75–76、165–166。"
+  },
+  "source_pdfs": [],
+  "note_accounting": {
+    "work_notes": 1682,
+    "shared_notes": 5,
+    "total": 1687,
+    "shared_note_lessons": [
+      "7A-08",
+      "8A-23",
+      "8B-12",
+      "8B-21",
+      "8B-22"
+    ]
+  },
+  "ocr_audit": {
+    "engine": "DeepSeek OCR text_recognition / rich_layout_recognition",
+    "method": "前五册沿用原PDF文字层，并以OCR对照相关页；新版九下以公众号文章图片为源，仅OCR目录2页和诗文相关17页（共19页），对照原图校订；未OCR整本书。",
+    "pages_checked": 152,
+    "pages_by_volume": {
+      "七年级上册": 22,
+      "七年级下册": 21,
+      "八年级上册": 29,
+      "八年级下册": 28,
+      "九年级上册": 33,
+      "九年级下册": 19
+    },
+    "whole_book_ocr": false,
+    "new_9b": {
+      "article_url": "https://mp.weixin.qq.com/s/0gNspadGuTL3_K6WDOt82g",
+      "image_count": 166,
+      "image_pdf": "语文九年级下册（2027年春季统编修订版，公众号分享图片）.pdf",
+      "pdf_sha256": "8bcf648faf4ce72654aeeb72ce60dfe16193290a5f06818b34c5b855d750a95d",
+      "ocr_pages": [
+        4,
+        5,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        75,
+        76,
+        165,
+        166
+      ],
+      "ocr_page_count": 19
+    },
+    "repairs_after_visual_confirmation": [
+      {
+        "work_id": "8A-11-01",
+        "work": "三峡",
+        "location": [
+          "正文",
+          "注释第21条"
+        ],
+        "missing": "巘",
+        "before": "绝多生怪柏；〔绝（yǎn）〕极高的山峰。",
+        "after": "绝巘多生怪柏；〔绝巘（yǎn）〕极高的山峰。"
+      },
+      {
+        "work_id": "8B-09-01",
+        "work": "桃花源记",
+        "location": [
+          "注释第40条"
+        ],
+        "missing": "驎",
+        "before": "名（lín）之，字子骥",
+        "after": "名驎（lín）之，字子骥"
+      }
+    ],
+    "remaining_difference_note": "其他原PDF文字层与OCR的差异已核对为OCR误读或非正文文字，未用OCR错字覆盖。新版九下按原图 OCR 校对；图片中疑似排印异常按原图保留，详见 source_anomalies。",
+    "source_anomalies": [
+      {
+        "page": 76,
+        "work_id": "9B-EX1-03",
+        "location": "赏析",
+        "text_as_printed": "良展美景",
+        "note": "图片原文作“展”，未按通行写法改为“辰”。"
+      },
+      {
+        "page": 76,
+        "work_id": "9B-EX1-03",
+        "location": "赏析",
+        "text_as_printed": "婀娜婆婆",
+        "note": "图片原文如此，未改为“婆娑”。"
+      },
+      {
+        "page": 63,
+        "work_id": "9B-12-03",
+        "location": "注释第5条",
+        "text_as_printed": "且他脱险",
+        "note": "图片原文作“且”，未按通行语义改为“助”。"
+      },
+      {
+        "page": 63,
+        "work_id": "9B-12-03",
+        "location": "注释第2条",
+        "text_as_printed": "“八百里驳”王济",
+        "note": "图片原文在引号后无标点，未代为增补。"
+      },
+      {
+        "page": 64,
+        "work_id": "9B-12-04",
+        "location": "注释第10条",
+        "text_as_printed": "〔列〕",
+        "note": "图片该条只有词头，未见释义；未借旧版补写。"
+      },
+      {
+        "page": 76,
+        "work_id": "9B-EX1-03",
+        "location": "注释第3条",
+        "text_as_printed": "去桂婆婆",
+        "note": "图片注释的词头如此，正文相应处作“桂婆娑”。"
+      }
+    ]
+  },
+  "revision": {
+    "id": "2027年春季统编修订版九年级下册",
+    "applied_on": "2026-12-20",
+    "source_url": "https://mp.weixin.qq.com/s/0gNspadGuTL3_K6WDOt82g",
+    "source_account": "微信公众号 聂成华",
+    "source_images": 166,
+    "image_pdf": "语文九年级下册（2027年春季统编修订版，公众号分享图片）.pdf",
+    "previous_lessons": 11,
+    "previous_works": 24,
+    "previous_notes": 459,
+    "current_lessons": 6,
+    "current_works": 15,
+    "current_notes": 183,
+    "removed_works": [
+      {
+        "id": "9B-20-01",
+        "title": "曹刿论战",
+        "unit": "第六单元",
+        "lesson": "20 曹刿论战"
+      },
+      {
+        "id": "9B-21-01",
+        "title": "邹忌讽齐王纳谏",
+        "unit": "第六单元",
+        "lesson": "21 邹忌讽齐王纳谏"
+      },
+      {
+        "id": "9B-22-01",
+        "title": "陈涉世家",
+        "unit": "第六单元",
+        "lesson": "22 陈涉世家"
+      },
+      {
+        "id": "9B-23-01",
+        "title": "出师表",
+        "unit": "第六单元",
+        "lesson": "23 出师表"
+      },
+      {
+        "id": "9B-24-01",
+        "title": "十五从军征",
+        "unit": "第六单元",
+        "lesson": "24 诗词曲五首"
+      },
+      {
+        "id": "9B-24-02",
+        "title": "白雪歌送武判官归京",
+        "unit": "第六单元",
+        "lesson": "24 诗词曲五首"
+      },
+      {
+        "id": "9B-24-03",
+        "title": "南乡子·登京口北固亭有怀",
+        "unit": "第六单元",
+        "lesson": "24 诗词曲五首"
+      },
+      {
+        "id": "9B-24-04",
+        "title": "过零丁洋",
+        "unit": "第六单元",
+        "lesson": "24 诗词曲五首"
+      },
+      {
+        "id": "9B-24-05",
+        "title": "山坡羊·潼关怀古",
+        "unit": "第六单元",
+        "lesson": "24 诗词曲五首"
+      }
+    ],
+    "note": "旧版九年级下册的24篇作品已全部替换为新版6个古诗文板块、15篇作品；未与旧版混合保留。",
+    "text_changed_works": [
+      "9B-12-04",
+      "9B-EX1-04",
+      "9B-EX2-02",
+      "9B-EX2-04"
+    ],
+    "appreciation_changed_works": [
+      "9B-EX1-03",
+      "9B-EX2-01"
+    ],
+    "note_text_changed_works": [
+      "9B-09-01",
+      "9B-10-01",
+      "9B-11-01",
+      "9B-12-01",
+      "9B-12-02",
+      "9B-12-03",
+      "9B-12-04",
+      "9B-EX1-03",
+      "9B-EX2-01",
+      "9B-EX2-02"
+    ],
+    "source_anomalies": [
+      {
+        "page": 76,
+        "work_id": "9B-EX1-03",
+        "location": "赏析",
+        "text_as_printed": "良展美景",
+        "note": "图片原文作“展”，未按通行写法改为“辰”。"
+      },
+      {
+        "page": 76,
+        "work_id": "9B-EX1-03",
+        "location": "赏析",
+        "text_as_printed": "婀娜婆婆",
+        "note": "图片原文如此，未改为“婆娑”。"
+      },
+      {
+        "page": 63,
+        "work_id": "9B-12-03",
+        "location": "注释第5条",
+        "text_as_printed": "且他脱险",
+        "note": "图片原文作“且”，未按通行语义改为“助”。"
+      },
+      {
+        "page": 63,
+        "work_id": "9B-12-03",
+        "location": "注释第2条",
+        "text_as_printed": "“八百里驳”王济",
+        "note": "图片原文在引号后无标点，未代为增补。"
+      },
+      {
+        "page": 64,
+        "work_id": "9B-12-04",
+        "location": "注释第10条",
+        "text_as_printed": "〔列〕",
+        "note": "图片该条只有词头，未见释义；未借旧版补写。"
+      },
+      {
+        "page": 76,
+        "work_id": "9B-EX1-03",
+        "location": "注释第3条",
+        "text_as_printed": "去桂婆婆",
+        "note": "图片注释的词头如此，正文相应处作“桂婆娑”。"
+      }
+    ]
+  }
+}

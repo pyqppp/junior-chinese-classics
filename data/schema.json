@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "统编版初中语文古诗文单篇记录",
+  "description": "works.jsonl 每行、或每册 JSON 的 lessons[].works[] 均使用此对象。",
+  "type": "object",
+  "required": [
+    "id",
+    "volume",
+    "volume_code",
+    "unit",
+    "section",
+    "lesson_id",
+    "lesson",
+    "title",
+    "author",
+    "dynasty",
+    "byline",
+    "genre",
+    "text",
+    "text_lines",
+    "text_compact",
+    "appreciation",
+    "appreciation_lines",
+    "appreciation_compact",
+    "notes",
+    "lesson_shared_notes",
+    "pdf_pages",
+    "textbook_pages",
+    "source_pdf"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(7A|7B|8A|8B|9A|9B)-[A-Z0-9]+-\\d{2}$"
+    },
+    "volume": {
+      "type": "string"
+    },
+    "volume_code": {
+      "type": "string"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "section": {
+      "enum": [
+        "课内古诗文",
+        "课外古诗词诵读"
+      ]
+    },
+    "lesson_id": {
+      "type": "string"
+    },
+    "lesson_no": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "lesson_title": {
+      "type": "string"
+    },
+    "lesson": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "author": {
+      "type": "string"
+    },
+    "dynasty": {
+      "type": "string"
+    },
+    "byline": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "genre": {
+      "enum": [
+        "诗",
+        "词",
+        "曲",
+        "文言文"
+      ]
+    },
+    "text": {
+      "type": "string"
+    },
+    "text_lines": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "text_compact": {
+      "type": "string"
+    },
+    "appreciation": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "appreciation_lines": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "appreciation_compact": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/note"
+      }
+    },
+    "lesson_shared_notes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/note"
+      }
+    },
+    "pdf_pages": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "textbook_pages": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "source_pdf": {
+      "type": "string"
+    },
+    "source_directory": {
+      "type": "string"
+    },
+    "extraction": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "note": {
+      "type": "object",
+      "required": [
+        "order",
+        "text",
+        "pdf_page",
+        "textbook_page",
+        "marker",
+        "is_source_note"
+      ],
+      "properties": {
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "text": {
+          "type": "string"
+        },
+        "pdf_page": {
+          "type": "integer"
+        },
+        "textbook_page": {
+          "type": "integer"
+        },
+        "marker": {
+          "type": "string"
+        },
+        "is_source_note": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}
